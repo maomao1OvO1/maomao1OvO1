@@ -32,7 +32,7 @@
 |---|---|---|---|
 | <img src="https://raw.githubusercontent.com/maomao1OvO1/biezhuang/main/docs/icon.png" width="24" height="24" alt="别装 BieZhuang 应用图标" /> ⭐ **别装 · BieZhuang** | OPPO / ColorOS 上通过 Shizuku 切换两个固定组件开关的小工具；带完整风险说明和一键恢复 | Java · Android · 无 `INTERNET` 权限 · MIT · v1.0.0 | [源码](https://github.com/maomao1OvO1/biezhuang) · [Release](https://github.com/maomao1OvO1/biezhuang/releases/tag/v1.0.0) |
 | ⭐ **开盖音效 · lid-open-sound** | Windows 笔记本合盖睡眠、开盖进桌面时，播放自己选的音效；安装、配置、卸载一条龙 | PowerShell · Windows 10/11 · 无驱动、无需管理员、不联网 · MIT · v2.0.0 | [源码](https://github.com/maomao1OvO1/lid-open-sound) · [Release](https://github.com/maomao1OvO1/lid-open-sound/releases/tag/v2.0.0) |
-| <img src="https://raw.githubusercontent.com/maomao1OvO1/girlune/main/icon.png" width="24" height="24" alt="Girlune 应用图标" /> ⭐ **Girlune · 给每一个女孩的离线经期记录** | 给妈妈、也给自己用的极简经期记录 App：只记出血第一天与最后一天；经量、不舒服、备注全部可选，不预填默认值；可改称呼与撤销；至少 2 个完整周期才预测，只作参考 | Android WebView + 单文件 HTML · 零权限、不联网、无账号、无广告、仅本机存储 · 582 项自动化断言 · MIT · v0.2.2 | [源码](https://github.com/maomao1OvO1/girlune) · [Release](https://github.com/maomao1OvO1/girlune/releases/tag/v0.2.2) |
+| <img src="https://raw.githubusercontent.com/maomao1OvO1/girlune/main/icon.png" width="24" height="24" alt="Girlune 应用图标" /> ⭐ **Girlune · 给每一个女孩的离线经期记录** | 给家人、也给自己用的极简经期记录 App：只记出血第一天与最后一天；经量、不舒服、备注全部可选，不预填默认值；可改称呼与撤销；至少 2 个完整周期才预测，只作参考 | Android WebView + 单文件 HTML · 零权限、不联网、无账号、无广告、仅本机存储 · 582 项自动化断言 · MIT · v0.2.2 | [源码](https://github.com/maomao1OvO1/girlune) · [Release](https://github.com/maomao1OvO1/girlune/releases/tag/v0.2.2) |
 | ⭐ **ToolPocket · 工具袋** | 37 个浏览器小工具：压图、转格式、JSON、哈希、密码、单位换算、cron……打开就用 | 纯前端、文件不上传、不用注册、中/英/日三语、PWA 可离线 | [在线](https://tools.maomaowang.top/) · [源码](https://github.com/maomao1OvO1/baigong) |
 | ⭐ **CoverMill · 封面工坊** | 输入一次标题，一次生成抖音、小红书、视频号、B 站、公众号、视频封面六种尺寸 | 20 套模板 · 本地照片 · 中文自动排版 · ZIP 批量导出 · 单文件约 30 KB · MIT | [在线](https://maomaowang.top/covermill/) · [源码](https://github.com/maomao1OvO1/covermill) |
 
@@ -56,7 +56,7 @@
 |---|---|
 | [biezhuang](https://github.com/maomao1OvO1/biezhuang) | OPPO / ColorOS 两个固定组件开关，通过 Shizuku 一键切换与恢复 |
 | [lid-open-sound](https://github.com/maomao1OvO1/lid-open-sound) | Windows 笔记本开盖进桌面时的自定义音效工具 |
-| [girlune](https://github.com/maomao1OvO1/girlune) | 给妈妈也给自己用的离线极简经期记录 App：零权限、无广告、数据只存本机 |
+| [girlune](https://github.com/maomao1OvO1/girlune) | 给家人也给自己用的离线极简经期记录 App：零权限、无广告、数据只存本机 |
 | [baigong](https://github.com/maomao1OvO1/baigong) | ToolPocket 工具袋：37 个纯前端本地工具 |
 | [covermill](https://github.com/maomao1OvO1/covermill) | CoverMill 封面工坊：一次输入、六种尺寸、本地批量导出 |
 | [maomao1OvO1.github.io](https://github.com/maomao1OvO1/maomao1OvO1.github.io) | 个人小站、原创塔防《共鸣之塔》、小游戏大厅与实验页面 |
