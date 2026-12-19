@@ -1,6 +1,6 @@
 {
-  "bytes": 9665070,
-  "human": "9.22 MiB",
+  "bytes": 9702063,
+  "human": "9.25 MiB",
   "repos": [
     {
       "name": "maomao1OvO1.github.io",
@@ -28,6 +28,11 @@
       "human": "38.34 KiB"
     },
     {
+      "name": "biezhuang",
+      "bytes": 36993,
+      "human": "36.13 KiB"
+    },
+    {
       "name": "magnet-miner",
       "bytes": 36042,
       "human": "35.20 KiB"
@@ -49,18 +54,19 @@
     }
   ],
   "languages": {
-    "HTML": 3880130,
+    "HTML": 3891659,
     "TypeScript": 2867733,
     "JavaScript": 2029206,
     "Python": 582415,
     "CSS": 267872,
-    "PowerShell": 30717,
+    "PowerShell": 36397,
+    "Java": 19784,
     "Shell": 6058,
     "VBScript": 939
   },
-  "repo_count": 9,
+  "repo_count": 10,
   "excluded_forks": [
     "kana-dojo"
   ],
-  "updated": "2026-12-18 00:19 UTC"
+  "updated": "2026-12-19 00:11 UTC"
 }
