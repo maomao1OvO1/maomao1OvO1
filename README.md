@@ -3,11 +3,12 @@
 <!-- ═══ 第一屏：横幅 + 名字 + 技术定位 ═══ -->
 <img src="assets/banner-anim.svg" width="100%" alt="毛毛" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6EC7,45:9F7AEA,100:4FD1C5&height=235&section=header&text=%E6%AF%9B%E6%AF%9B&fontSize=78&fontColor=ffffff&fontAlignY=31&desc=Web%20%7C%20Games%20%7C%20Automation&descAlignY=54&descSize=19&animation=twinkling" width="100%" alt="毛毛 · Web / Games / Automation" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6EC7,45:9F7AEA,100:4FD1C5&height=235&section=header&text=%E6%AF%9B%E6%AF%9B&fontSize=78&fontColor=ffffff&fontAlignY=31&desc=Web%20%C2%B7%20Tools%20%C2%B7%20Games%20%C2%B7%20Automation&descAlignY=54&descSize=19&animation=twinkling" width="100%" alt="毛毛 · Web / Tools / Games / Automation" />
 
 <br />
 
-<a href="https://maomao1ovo1.github.io"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-maomao1ovo1.github.io-FF6EC7?style=for-the-badge&labelColor=4C1D95" alt="个人主页" /></a>
+<a href="https://maomaowang.top"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-maomaowang.top-FF6EC7?style=for-the-badge&labelColor=4C1D95" alt="个人主页" /></a>
+<a href="https://github.com/maomao1OvO1?tab=repositories"><img src="https://img.shields.io/badge/GitHub-9%20%E4%B8%AA%E5%8E%9F%E5%88%9B%E4%BB%93%E5%BA%93-9F7AEA?style=for-the-badge&logo=github&labelColor=4C1D95" alt="GitHub 原创仓库" /></a>
 
 </div>
 
@@ -15,62 +16,96 @@
 
 ## 🧭 简介
 
-学生，主要写前端。自己的站、小游戏和工具，从画界面到部署上线都是一个人做的。
+**学生 / 独立开发者 · 二次元技术宅 🐋**
 
-写得最多的是 Canvas 渲染和网页游戏，也做纯前端工具、零依赖的 Node 服务，偶尔折腾 Android 自动化。桌面是 Windows 10 + Ubuntu 24.04 双系统，出门换手机 Termux，仓库和命令两边一样。
+喜欢把脑子里的点子做成**真能用的东西**：从界面、代码、测试到上线、文档、发布，一个人做完。
 
-排障和配置管理用 DeepSeek Harness，桌面和手机各装一份，插件自己维护。
+主要写 Web（Canvas 2D / 3D、小游戏、纯前端工具），也做 **Windows 桌面小工具** 和 **Android 自动化**。偏好零依赖、本地优先、源码可查、能开源就开源。
 
-## 🚀 项目
+桌面是 Windows 10 + Ubuntu 24.04 双系统，出门用 Android + Termux；日常排障、写代码和部署用 DeepSeek Harness，自己维护插件。
 
-| 项目 | 技术要点 | 入口 |
-|---|---|---|
-| ⭐ **个人小站** | 静态站点 + 单页导航；游戏 / 音乐 / 相册三个子站 | [在线](https://maomao1ovo1.github.io) · [源码](https://github.com/maomao1OvO1/maomao1OvO1.github.io) |
-| **共鸣之塔** | 像素塔防：元素共鸣、8 座塔、无尽模式；Canvas 逐帧渲染 | [在线](https://maomao1ovo1.github.io/games/td/source/game.html) · [源码](https://github.com/maomao1OvO1/maomao1OvO1.github.io) |
-| **小游戏大厅** | 8 款小游戏（2048 / 贪吃蛇 / 大鱼吃小鱼 / 打字 / 猜数字 / 五子棋 / 国际象棋 / 围棋）+ 在线排行榜 | [在线](https://maomao1ovo1.github.io/games.html) |
-| ⭐ **ToolPocket 工具袋** | 35 个纯前端工具，文件不上传、无需注册；中 / 英 / 日三语 | [在线](https://tools.maomaowang.top/) · [源码](https://github.com/maomao1OvO1/baigong) |
-| ⭐ **CoverMill** | 纯前端 Canvas 批量出图：20 套模板 × 6 种平台尺寸，ZIP 打包导出 | [在线](https://maomaowang.top/covermill/) · [源码](https://github.com/maomao1OvO1/covermill) |
-| **NFC 一贴就听** | NFC 标签触发网页 + HLS 流播放 | [在线](https://maomao1ovo1.github.io/nfc-tap-9f3a/) · [源码](https://github.com/maomao1OvO1/nfc-tap-9f3a) |
-| **太阳系 3D** | 3D 星球模型与轨道交互 | [在线](https://maomao1ovo1.github.io/solar-system/) |
-| **硬件测试大厅** | 指纹 / 传感器免授权检测，逐项权限申请 | [在线](https://maomao1ovo1.github.io/hardware-lab/) |
-| **JS 渲染演示** | 单文件零依赖：HTML 只留一个空 `<div>`，页面元素全部由 JS 构建 | [在线](https://maomao1ovo1.github.io/render.html) |
-| **磁力认知小游戏** | 面向低龄用户的磁力交互演示 | [在线](https://minero-magnetico.maomaowang.top/) · [源码](https://github.com/maomao1OvO1/magnet-miner) |
-| **排行榜服务** | 零依赖 Node.js：上报分数 → 维护全球榜 → `/ranking` 查询；内置限流防刷 | [源码](https://github.com/maomao1OvO1/myserver) |
+## 🚀 精选项目
+
+### 🧰 工具，真的会用上的那种
+
+| 项目 | 它能做什么 | 技术 / 特点 | 入口 |
+|---|---|---|---|
+| ⭐ **别装 · BieZhuang** | OPPO / ColorOS 上通过 Shizuku 切换两个固定组件开关的小工具；带完整风险说明和一键恢复 | Java · Android · 无 `INTERNET` 权限 · MIT · v1.0.0 | [源码](https://github.com/maomao1OvO1/biezhuang) · [Release](https://github.com/maomao1OvO1/biezhuang/releases/tag/v1.0.0) |
+| ⭐ **开盖音效 · lid-open-sound** | Windows 笔记本合盖睡眠、开盖进桌面时，播放自己选的音效；安装、配置、卸载一条龙 | PowerShell · Windows 10/11 · 无驱动、无需管理员、不联网 · MIT · v2.0.0 | [源码](https://github.com/maomao1OvO1/lid-open-sound) · [Release](https://github.com/maomao1OvO1/lid-open-sound/releases/tag/v2.0.0) |
+| ⭐ **ToolPocket · 工具袋** | 37 个浏览器小工具：压图、转格式、JSON、哈希、密码、单位换算、cron……打开就用 | 纯前端、文件不上传、不用注册、中/英/日三语、PWA 可离线 | [在线](https://tools.maomaowang.top/) · [源码](https://github.com/maomao1OvO1/baigong) |
+| ⭐ **CoverMill · 封面工坊** | 输入一次标题，一次生成抖音、小红书、视频号、B 站、公众号、视频封面六种尺寸 | 20 套模板 · 本地照片 · 中文自动排版 · ZIP 批量导出 · 单文件约 30 KB · MIT | [在线](https://maomaowang.top/covermill/) · [源码](https://github.com/maomao1OvO1/covermill) |
+
+### 🌐 网站与游戏
+
+| 项目 | 它能做什么 | 技术 / 特点 | 入口 |
+|---|---|---|---|
+| ⭐ **个人小站** | 自写自托管的个人主页；AI 余额查询盒、硬件测试实验室、音乐、相册、留言箱 | GitHub Pages · Firebase 登录/数据 · 反爬守卫 · 深色模式 · MIT | [主站](https://maomaowang.top/) · [源码](https://github.com/maomao1OvO1/maomao1OvO1.github.io) |
+| **《共鸣之塔》** | 原创像素塔防：元素共鸣、8 座塔、无尽模式 | Canvas 2D 逐帧渲染 · 零外部素材 | [在线玩](https://maomaowang.top/games/td/source/game.html) · [源码](https://github.com/maomao1OvO1/maomao1OvO1.github.io) |
+| **小游戏大厅** | 2048、贪吃蛇、棋类等 8 款小游戏，全部带排行榜 | 纯前端 + Firestore · 在线排行榜 | [在线玩](https://maomaowang.top/games.html) |
+| ⭐ **磁力小矿工** | 给小朋友的磁力认知小游戏：三关判断 + 磁力画板 | 零依赖 · WebP 按需加载（首屏约 124 KB）· 单文件离线版 | [在线玩](https://minero-magnetico.maomaowang.top/) · [源码](https://github.com/maomao1OvO1/magnet-miner) |
+| **NFC 一贴就听** | 手机贴一下 NFC 挂件 → 网页播放器，十首歌随心切 | NFC / H5 · HLS 音频分片 · 离线缓存 · 锁屏/耳机控制 · Cloudflare Worker | [在线](https://maomaowang.top/nfc-tap-9f3a/) · [源码](https://github.com/maomao1OvO1/nfc-tap-9f3a) |
+| **myserver** | 小游戏排行榜后端：上报分数、分游戏全球榜、防刷分 | 纯 Node.js，零第三方依赖，文件存储 · MIT | [源码](https://github.com/maomao1OvO1/myserver) |
+
+<details>
+<summary><b>📦 全部原创仓库速览</b></summary>
+
+<br />
+
+| 仓库 | 一句话 |
+|---|---|
+| [biezhuang](https://github.com/maomao1OvO1/biezhuang) | OPPO / ColorOS 两个固定组件开关，通过 Shizuku 一键切换与恢复 |
+| [lid-open-sound](https://github.com/maomao1OvO1/lid-open-sound) | Windows 笔记本开盖进桌面时的自定义音效工具 |
+| [baigong](https://github.com/maomao1OvO1/baigong) | ToolPocket 工具袋：37 个纯前端本地工具 |
+| [covermill](https://github.com/maomao1OvO1/covermill) | CoverMill 封面工坊：一次输入、六种尺寸、本地批量导出 |
+| [maomao1OvO1.github.io](https://github.com/maomao1OvO1/maomao1OvO1.github.io) | 个人小站、原创塔防《共鸣之塔》、小游戏大厅与实验页面 |
+| [magnet-miner](https://github.com/maomao1OvO1/magnet-miner) | 给小朋友的磁力认知小游戏 |
+| [nfc-tap-9f3a](https://github.com/maomao1OvO1/nfc-tap-9f3a) | NFC 一贴就听的网页播放器 |
+| [myserver](https://github.com/maomao1OvO1/myserver) | 零依赖 Node.js 小游戏排行榜服务 |
+| [maomaowang.top](https://github.com/maomao1OvO1/maomaowang.top) | 个人小站的短域名跳转页 |
+
+<sub>另有学习用 fork <a href="https://github.com/maomao1OvO1/kana-dojo">kana-dojo</a>（上游 <a href="https://github.com/lingdojo/kana-dojo">lingdojo/kana-dojo</a>，AGPL-3.0），非原创作品。</sub>
+
+</details>
 
 ## 🏗 工程实践
 
-静态页面放 GitHub Pages，要接口的丢给 Cloudflare Workers，实时数据用一个自建 Node 进程顶着。代码统计和贡献图交给 GitHub Actions 每天重算，不用管。
-
-能写成一个文件就不拆包：工具袋和 CoverMill 都是纯前端，计算全在浏览器里，文件不上传，也不收集数据。
-
-Windows 10 和 Ubuntu 24.04 装在同一个盘上，D 盘两边共用。平时桌面写，出门用手机 Termux 接着写，仓库和命令行一样；长任务 SSH 扔回电脑跑，ADB 和 Shizuku 管设备。
+- **本地优先**：工具袋、CoverMill、磁力小矿工、开盖音效都尽量在本地完成，不联网、不上传、不注册；必须联网的地方才接 Firebase / Cloudflare Workers。
+- **能小就别复杂**：工具袋和 CoverMill 都是纯前端；CoverMill 整站只有一个约 30 KB 的 HTML；小磁力游戏首屏约 124 KB，还留了单文件离线版。
+- **自己写、自己托管**：静态站放 GitHub Pages；接口需要代理就用 Cloudflare Workers；实时数据用 Firestore 或自建 Node 服务；代码统计和贡献图交给 GitHub Actions 每天重算。
+- **开源和风险都摊开说**：常用 MIT；涉及系统权限的工具（如「别装」）在 README 顶部把风险、适用设备、恢复方法写清楚，不隐藏实现。
+- **跨设备开发**：Windows 10 + Ubuntu 24.04 双系统同盘，D 盘共用；出门用 Android + Termux 接着写，长任务 SSH 扔回电脑跑，ADB / Shizuku 管设备。
 
 ## 🧰 技术栈
 
 <div align="center">
 
-<!-- 技术栈 -->
+<!-- 常用语言 / 平台 -->
 <a href="https://developer.mozilla.org/zh-CN/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
 <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
 <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /></a>
 <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
-<a href="https://firebase.google.com/"><img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" /></a>
-<a href="https://www.cloudflare.com/"><img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" /></a>
-<a href="https://www.deepseek.com"><img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek" /></a>
-<a href="https://github.com/deepseek-ai/deepseek-harness"><img src="https://img.shields.io/badge/DeepSeek%20Harness-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek Harness" /></a>
-
-<sub>最后两枚是工具：DeepSeek 是模型，DeepSeek Harness 是运行壳。</sub>
+<a href="https://www.java.com/"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /></a>
+<a href="https://www.android.com/"><img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" /></a>
+<a href="https://learn.microsoft.com/powershell/"><img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" /></a>
 
 <br />
 
-<!-- 开发环境：桌面双系统 + 移动端 -->
+<!-- 服务 / 工具 -->
+<a href="https://firebase.google.com/"><img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" /></a>
+<a href="https://www.cloudflare.com/"><img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" /></a>
+<a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" /></a>
+<a href="https://www.deepseek.com"><img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek" /></a>
+<a href="https://github.com/deepseek-ai/deepseek-harness"><img src="https://img.shields.io/badge/DeepSeek%20Harness-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek Harness" /></a>
+
+<sub>DeepSeek 是模型，DeepSeek Harness 是运行壳；两者都是日常开发工具。</sub>
+
+<br />
+
+<!-- 开发环境 -->
 <a href="https://www.microsoft.com/windows"><img src="https://img.shields.io/badge/Windows%2010-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10" /></a>
 <a href="https://ubuntu.com/"><img src="https://img.shields.io/badge/Ubuntu%2024.04-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu 24.04" /></a>
-<a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" /></a>
-<a href="https://learn.microsoft.com/powershell/"><img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" /></a>
 <a href="https://termux.dev/"><img src="https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=termux&logoColor=white" alt="Termux" /></a>
-
-<sub>桌面双系统 + 手机 Termux，用的是同一套命令和仓库。</sub>
+<a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" /></a>
 
 <details>
 <summary><b>🔧 点开看完整技术栈</b></summary>
@@ -82,8 +117,6 @@ Windows 10 和 Ubuntu 24.04 装在同一个盘上，D 盘两边共用。平时�
 <a href="https://vite.dev/"><img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" /></a>
 <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="TailwindCSS" /></a>
 <a href="https://expressjs.com/"><img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" /></a>
-<a href="https://www.android.com/"><img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" /></a>
-<a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" /></a>
 <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
 <a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.kernel.org/"><img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" /></a>
@@ -91,7 +124,7 @@ Windows 10 和 Ubuntu 24.04 装在同一个盘上，D 盘两边共用。平时�
 <a href="https://www.npmjs.com/"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" /></a>
 <a href="https://www.markdownguide.org/"><img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" /></a>
 
-<sub>工具链：VS Code · PowerShell · bash · Termux · SSH · ffmpeg · ADB · TTS · GitHub Pages</sub>
+<sub>工具链：VS Code · PowerShell · bash · Termux · SSH · ffmpeg · ADB · Shizuku · TTS · GitHub Pages</sub>
 
 </details>
 
@@ -132,17 +165,21 @@ Windows 10 和 Ubuntu 24.04 装在同一个盘上，D 盘两边共用。平时�
 <a href="https://github.com/maomao1OvO1/maomao1OvO1.github.io">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=maomao1OvO1&repo=maomao1OvO1.github.io&bg_color=4C1D95&title_color=FF6EC7&text_color=F5F3FF&icon_color=68D391&border_color=FF6EC7" height="180" alt="毛毛的个人主页仓库" />
 </a>
+<a href="https://github.com/maomao1OvO1/biezhuang">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=maomao1OvO1&repo=biezhuang&bg_color=4C1D95&title_color=FF6EC7&text_color=F5F3FF&icon_color=68D391&border_color=FF6EC7" height="180" alt="别装 BieZhuang" />
+</a>
+<a href="https://github.com/maomao1OvO1/lid-open-sound">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=maomao1OvO1&repo=lid-open-sound&bg_color=4C1D95&title_color=FF6EC7&text_color=F5F3FF&icon_color=68D391&border_color=FF6EC7" height="180" alt="开盖音效 lid-open-sound" />
+</a>
 
 <br />
 
-<a href="https://maomao1ovo1.github.io"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-maomao1ovo1.github.io-FF6EC7?style=for-the-badge&labelColor=4C1D95" alt="个人主页" /></a>
-<a href="https://github.com/maomao1OvO1/maomao1OvO1.github.io"><img src="https://img.shields.io/github/created-at/maomao1OvO1/maomao1OvO1.github.io?style=for-the-badge&color=68D391&labelColor=4C1D95&label=%E5%BB%BA%E7%AB%99" alt="建站时长" /></a>
-<a href="https://github.com/maomao1OvO1/maomao1OvO1"><img src="https://img.shields.io/github/commit-activity/m/maomao1OvO1/maomao1OvO1?style=for-the-badge&color=FF6EC7&labelColor=4C1D95&label=%E6%9C%AC%E6%9C%88%E6%8F%90%E4%BA%A4" alt="本月提交" /></a>
-<a href="https://github.com/maomao1OvO1/maomao1OvO1/blob/main/code-stats.json"><img src="https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/maomao1OvO1/maomao1OvO1/main/code-stats.json&query=%24.human&style=for-the-badge&color=4FD1C5&labelColor=4C1D95&label=%E4%BB%A3%E7%A0%81%E6%80%BB%E9%87%8F" alt="所有仓库代码总量" /></a>
+<a href="https://maomaowang.top/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-maomaowang.top-FF6EC7?style=for-the-badge&labelColor=4C1D95" alt="个人主页" /></a>
 <a href="https://github.com/maomao1OvO1?tab=followers"><img src="https://img.shields.io/github/followers/maomao1OvO1?style=for-the-badge&label=%E5%85%B3%E6%B3%A8&color=FF6EC7&labelColor=4C1D95" alt="关注" /></a>
-<a href="https://github.com/maomao1OvO1?tab=stars"><img src="https://img.shields.io/github/stars/maomao1OvO1/maomao1OvO1?style=for-the-badge&label=Star&color=FFD93D&labelColor=4C1D95" alt="Star" /></a>
 <a href="https://github.com/maomao1OvO1?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmaomao1OvO1&query=%24.public_repos&label=%E4%BB%93%E5%BA%93&color=68D391&labelColor=4C1D95&style=for-the-badge&logo=github" alt="仓库数" /></a>
-<a href="https://maomao1ovo1.github.io/error.html"><img src="https://img.shields.io/badge/404-%E8%BF%99%E9%A1%B5%E8%B7%91%E4%B8%A2%E4%BA%86%20%C2%B7%20%E7%82%B9%E6%88%91%E8%BF%9B%E6%8A%A5%E9%94%99%E7%8E%B0%E5%9C%BA-FF5C8A?style=for-the-badge&labelColor=4C1D95" alt="404 · 这页跑丢了" /></a>
+<a href="https://github.com/maomao1OvO1/maomao1OvO1/blob/main/code-stats.json"><img src="https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/maomao1OvO1/maomao1OvO1/main/code-stats.json&query=%24.human&style=for-the-badge&color=4FD1C5&labelColor=4C1D95&label=%E4%BB%A3%E7%A0%81%E6%80%BB%E9%87%8F" alt="所有仓库代码总量" /></a>
+<a href="https://github.com/maomao1OvO1/maomao1OvO1"><img src="https://img.shields.io/github/commit-activity/m/maomao1OvO1/maomao1OvO1?style=for-the-badge&color=FF6EC7&labelColor=4C1D95&label=%E6%9C%AC%E6%9C%88%E6%8F%90%E4%BA%A4" alt="本月提交" /></a>
+<a href="https://maomaowang.top/error.html"><img src="https://img.shields.io/badge/404-%E8%BF%99%E9%A1%B5%E8%B7%91%E4%B8%A2%E4%BA%86%20%C2%B7%20%E7%82%B9%E6%88%91%E8%BF%9B%E6%8A%A5%E9%94%99%E7%8E%B0%E5%9C%BA-FF5C8A?style=for-the-badge&labelColor=4C1D95" alt="404 · 这页跑丢了" /></a>
 
 </div>
 
@@ -152,9 +189,9 @@ Windows 10 和 Ubuntu 24.04 装在同一个盘上，D 盘两边共用。平时�
 
 <div align="center">
 
-**写完了就上线。**
+**写完了就上线。能开源的就开源。**
 
-<sub>源码都在上表对应的仓库里。</sub>
+<sub>源码都在上表对应的仓库里 · <a href="https://maomaowang.top/">maomaowang.top</a></sub>
 
 <br /><br />
 
