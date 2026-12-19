@@ -1,6 +1,6 @@
 {
-  "bytes": 9702063,
-  "human": "9.25 MiB",
+  "bytes": 10178136,
+  "human": "9.71 MiB",
   "repos": [
     {
       "name": "maomao1OvO1.github.io",
@@ -11,6 +11,11 @@
       "name": "baigong",
       "bytes": 2990667,
       "human": "2.85 MiB"
+    },
+    {
+      "name": "girlune",
+      "bytes": 476073,
+      "human": "464.92 KiB"
     },
     {
       "name": "nfc-tap-9f3a",
@@ -54,19 +59,19 @@
     }
   ],
   "languages": {
-    "HTML": 3891659,
+    "HTML": 4251928,
     "TypeScript": 2867733,
-    "JavaScript": 2029206,
+    "JavaScript": 2132787,
     "Python": 582415,
     "CSS": 267872,
-    "PowerShell": 36397,
-    "Java": 19784,
+    "PowerShell": 41060,
+    "Java": 27344,
     "Shell": 6058,
     "VBScript": 939
   },
-  "repo_count": 10,
+  "repo_count": 11,
   "excluded_forks": [
     "kana-dojo"
   ],
-  "updated": "2026-12-19 00:11 UTC"
+  "updated": "2026-12-19 23:47 UTC"
 }
