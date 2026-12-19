@@ -8,7 +8,7 @@
 <br />
 
 <a href="https://maomaowang.top"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-maomaowang.top-FF6EC7?style=for-the-badge&labelColor=4C1D95" alt="个人主页" /></a>
-<a href="https://github.com/maomao1OvO1?tab=repositories"><img src="https://img.shields.io/badge/GitHub-9%20%E4%B8%AA%E5%8E%9F%E5%88%9B%E4%BB%93%E5%BA%93-9F7AEA?style=for-the-badge&logo=github&labelColor=4C1D95" alt="GitHub 原创仓库" /></a>
+<a href="https://github.com/maomao1OvO1?tab=repositories"><img src="https://img.shields.io/badge/GitHub-10%20%E4%B8%AA%E5%8E%9F%E5%88%9B%E4%BB%93%E5%BA%93-9F7AEA?style=for-the-badge&logo=github&labelColor=4C1D95" alt="GitHub 原创仓库" /></a>
 
 </div>
 
@@ -32,6 +32,7 @@
 |---|---|---|---|
 | ⭐ **别装 · BieZhuang** | OPPO / ColorOS 上通过 Shizuku 切换两个固定组件开关的小工具；带完整风险说明和一键恢复 | Java · Android · 无 `INTERNET` 权限 · MIT · v1.0.0 | [源码](https://github.com/maomao1OvO1/biezhuang) · [Release](https://github.com/maomao1OvO1/biezhuang/releases/tag/v1.0.0) |
 | ⭐ **开盖音效 · lid-open-sound** | Windows 笔记本合盖睡眠、开盖进桌面时，播放自己选的音效；安装、配置、卸载一条龙 | PowerShell · Windows 10/11 · 无驱动、无需管理员、不联网 · MIT · v2.0.0 | [源码](https://github.com/maomao1OvO1/lid-open-sound) · [Release](https://github.com/maomao1OvO1/lid-open-sound/releases/tag/v2.0.0) |
+| <img src="https://raw.githubusercontent.com/maomao1OvO1/girlune/main/icon.png" width="24" height="24" alt="Girlune 应用图标" /> ⭐ **Girlune · 给每一个女孩的离线经期记录** | 给妈妈、也给自己用的极简经期记录 App：只记出血第一天与最后一天；经量、不舒服、备注全部可选，不预填默认值；可改称呼与撤销；至少 2 个完整周期才预测，只作参考 | Android WebView + 单文件 HTML · 零权限、不联网、无账号、无广告、仅本机存储 · 582 项自动化断言 · MIT · v0.2.2 | [源码](https://github.com/maomao1OvO1/girlune) · [Release](https://github.com/maomao1OvO1/girlune/releases/tag/v0.2.2) |
 | ⭐ **ToolPocket · 工具袋** | 37 个浏览器小工具：压图、转格式、JSON、哈希、密码、单位换算、cron……打开就用 | 纯前端、文件不上传、不用注册、中/英/日三语、PWA 可离线 | [在线](https://tools.maomaowang.top/) · [源码](https://github.com/maomao1OvO1/baigong) |
 | ⭐ **CoverMill · 封面工坊** | 输入一次标题，一次生成抖音、小红书、视频号、B 站、公众号、视频封面六种尺寸 | 20 套模板 · 本地照片 · 中文自动排版 · ZIP 批量导出 · 单文件约 30 KB · MIT | [在线](https://maomaowang.top/covermill/) · [源码](https://github.com/maomao1OvO1/covermill) |
 
@@ -55,6 +56,7 @@
 |---|---|
 | [biezhuang](https://github.com/maomao1OvO1/biezhuang) | OPPO / ColorOS 两个固定组件开关，通过 Shizuku 一键切换与恢复 |
 | [lid-open-sound](https://github.com/maomao1OvO1/lid-open-sound) | Windows 笔记本开盖进桌面时的自定义音效工具 |
+| [girlune](https://github.com/maomao1OvO1/girlune) | 给妈妈也给自己用的离线极简经期记录 App：零权限、无广告、数据只存本机 |
 | [baigong](https://github.com/maomao1OvO1/baigong) | ToolPocket 工具袋：37 个纯前端本地工具 |
 | [covermill](https://github.com/maomao1OvO1/covermill) | CoverMill 封面工坊：一次输入、六种尺寸、本地批量导出 |
 | [maomao1OvO1.github.io](https://github.com/maomao1OvO1/maomao1OvO1.github.io) | 个人小站、原创塔防《共鸣之塔》、小游戏大厅与实验页面 |
@@ -69,7 +71,7 @@
 
 ## 🏗 工程实践
 
-- **本地优先**：工具袋、CoverMill、磁力小矿工、开盖音效都尽量在本地完成，不联网、不上传、不注册；必须联网的地方才接 Firebase / Cloudflare Workers。
+- **本地优先**：工具袋、CoverMill、磁力小矿工、开盖音效、Girlune 都尽量在本地完成，不联网、不上传、不注册；必须联网的地方才接 Firebase / Cloudflare Workers。
 - **能小就别复杂**：工具袋和 CoverMill 都是纯前端；CoverMill 整站只有一个约 30 KB 的 HTML；小磁力游戏首屏约 124 KB，还留了单文件离线版。
 - **自己写、自己托管**：静态站放 GitHub Pages；接口需要代理就用 Cloudflare Workers；实时数据用 Firestore 或自建 Node 服务；代码统计和贡献图交给 GitHub Actions 每天重算。
 - **开源和风险都摊开说**：常用 MIT；涉及系统权限的工具（如「别装」）在 README 顶部把风险、适用设备、恢复方法写清楚，不隐藏实现。
@@ -170,6 +172,9 @@
 </a>
 <a href="https://github.com/maomao1OvO1/lid-open-sound">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=maomao1OvO1&repo=lid-open-sound&bg_color=4C1D95&title_color=FF6EC7&text_color=F5F3FF&icon_color=68D391&border_color=FF6EC7" height="180" alt="开盖音效 lid-open-sound" />
+</a>
+<a href="https://github.com/maomao1OvO1/girlune">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=maomao1OvO1&repo=girlune&bg_color=4C1D95&title_color=FF6EC7&text_color=F5F3FF&icon_color=68D391&border_color=FF6EC7" height="180" alt="Girlune 给每一个女孩的离线经期记录" />
 </a>
 
 <br />
