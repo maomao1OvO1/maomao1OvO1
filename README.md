@@ -99,8 +99,6 @@
 <a href="https://www.deepseek.com"><img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek" /></a>
 <a href="https://github.com/deepseek-ai/deepseek-harness"><img src="https://img.shields.io/badge/DeepSeek%20Harness-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek Harness" /></a>
 
-<sub>DeepSeek 是模型，DeepSeek Harness 是运行壳；两者都是日常开发工具。</sub>
-
 <br />
 
 <!-- 开发环境 -->
