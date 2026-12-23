@@ -8,7 +8,7 @@
 <br />
 
 <img src="https://img.shields.io/badge/%F0%9F%8C%90%20%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-%E6%96%BD%E5%B7%A5%E4%B8%AD-9CA3AF?style=for-the-badge&labelColor=4C1D95" alt="个人主页 · 施工中" />
-<a href="https://github.com/maomao1OvO1?tab=repositories"><img src="https://img.shields.io/badge/GitHub-10%20%E4%B8%AA%E5%8E%9F%E5%88%9B%E4%BB%93%E5%BA%93-9F7AEA?style=for-the-badge&logo=github&labelColor=4C1D95" alt="GitHub 原创仓库" /></a>
+<a href="https://github.com/maomao1OvO1?tab=repositories"><img src="https://img.shields.io/badge/GitHub-8%20%E4%B8%AA%E5%8E%9F%E5%88%9B%E4%BB%93%E5%BA%93-9F7AEA?style=for-the-badge&logo=github&labelColor=4C1D95" alt="GitHub 原创仓库" /></a>
 
 </div>
 
@@ -45,7 +45,6 @@
 | **小游戏大厅** | 2048、贪吃蛇、棋类等 8 款小游戏，全部带排行榜 | 纯前端 + Firestore · 在线排行榜 | 施工中 |
 | ⭐ **磁力小矿工** | 给小朋友的磁力认知小游戏：三关判断 + 磁力画板 | 零依赖 · WebP 按需加载（首屏约 124 KB）· 单文件离线版 | [在线玩](https://minero-magnetico.maomaowang.top/) · [源码](https://github.com/maomao1OvO1/magnet-miner) |
 | **NFC 一贴就听** | 手机贴一下 NFC 挂件 → 网页播放器，十首歌随心切 | NFC / H5 · HLS 音频分片 · 离线缓存 · 锁屏/耳机控制 · Cloudflare Worker | 施工中 · [源码](https://github.com/maomao1OvO1/nfc-tap-9f3a) |
-| **myserver** | 小游戏排行榜后端：上报分数、分游戏全球榜、防刷分 | 纯 Node.js，零第三方依赖，文件存储 · MIT | [源码](https://github.com/maomao1OvO1/myserver) |
 
 <details>
 <summary><b>📦 全部原创仓库速览</b></summary>
@@ -62,8 +61,6 @@
 | [maomao1OvO1.github.io](https://github.com/maomao1OvO1/maomao1OvO1.github.io) | 个人小站、原创塔防《共鸣之塔》、小游戏大厅与实验页面 |
 | [magnet-miner](https://github.com/maomao1OvO1/magnet-miner) | 给小朋友的磁力认知小游戏 |
 | [nfc-tap-9f3a](https://github.com/maomao1OvO1/nfc-tap-9f3a) | NFC 一贴就听的网页播放器 |
-| [myserver](https://github.com/maomao1OvO1/myserver) | 零依赖 Node.js 小游戏排行榜服务 |
-| [maomaowang.top](https://github.com/maomao1OvO1/maomaowang.top) | 旧版短域名跳转页（已停用） |
 
 <sub>另有学习用 fork <a href="https://github.com/maomao1OvO1/kana-dojo">kana-dojo</a>（上游 <a href="https://github.com/lingdojo/kana-dojo">lingdojo/kana-dojo</a>，AGPL-3.0），非原创作品。</sub>
 
