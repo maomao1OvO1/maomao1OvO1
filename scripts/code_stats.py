@@ -74,7 +74,7 @@ def render_svg(stats):
     # 背景 + 圆角
     s.append(f'<rect x="0" y="0" width="{W}" height="{H}" rx="16" fill="{C_BG}"/>')
     # 顶部：标题 + 大数字 + 副信息
-    s.append(f'<text x="28" y="36" fill="{C_DIM}" font-size="15">🐋 毛毛的代码总览</text>')
+    s.append(f'<text x="28" y="36" fill="{C_DIM}" font-size="15">毛毛的代码总览</text>')
     s.append(f'<text x="28" y="80" fill="{C_TEXT}" font-size="34" font-weight="bold">{esc(stats["human"])}</text>')
     s.append(f'<text x="28" y="104" fill="{C_DIM}" font-size="13">'
              f'所有仓库代码总量 · 共 {stats["repo_count"]} 个仓库（已排除 fork） · 更新于 {esc(stats["updated"])}</text>')
