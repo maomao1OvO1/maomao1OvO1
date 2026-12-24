@@ -33,8 +33,8 @@ jobs:
 
       - name: 提交回仓库
         run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name  "maomao1OvO1"
+          git config user.email "246803312+maomao1OvO1@users.noreply.github.com"
           git add code-stats.json code-stats.svg
           if git diff --staged --quiet; then
             echo "统计结果没有变化，跳过提交"

@@ -7,7 +7,7 @@
 
 <br />
 
-<img src="https://img.shields.io/badge/%F0%9F%8C%90%20%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-%E6%96%BD%E5%B7%A5%E4%B8%AD-9CA3AF?style=for-the-badge&labelColor=4C1D95" alt="个人主页 · 施工中" />
+<a href="https://maomaowang.top"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-%E5%B7%B2%E4%B8%8A%E7%BA%BF-68D391?style=for-the-badge&labelColor=4C1D95" alt="个人主页 · 已上线" /></a>
 <a href="https://github.com/maomao1OvO1?tab=repositories"><img src="https://img.shields.io/badge/GitHub-8%20%E4%B8%AA%E5%8E%9F%E5%88%9B%E4%BB%93%E5%BA%93-9F7AEA?style=for-the-badge&logo=github&labelColor=4C1D95" alt="GitHub 原创仓库" /></a>
 
 </div>
@@ -34,17 +34,17 @@
 | ⭐ **开盖音效 · lid-open-sound** | Windows 笔记本合盖睡眠、开盖进桌面时，播放自己选的音效；安装、配置、卸载一条龙 | PowerShell · Windows 10/11 · 无驱动、无需管理员、不联网 · MIT · v2.0.0 | [源码](https://github.com/maomao1OvO1/lid-open-sound) · [Release](https://github.com/maomao1OvO1/lid-open-sound/releases/tag/v2.0.0) |
 | <img src="https://raw.githubusercontent.com/maomao1OvO1/girlune/main/icon.png" width="24" height="24" alt="Girlune 应用图标" /> ⭐ **Girlune · 给每一个女孩的离线经期记录** | 给家人、也给自己用的极简经期记录 App：只记出血第一天与最后一天；经量、不舒服、备注全部可选，不预填默认值；可改称呼与撤销；至少 2 个完整周期才预测，只作参考 | Android WebView + 单文件 HTML · 零权限、不联网、无账号、无广告、仅本机存储 · 582 项自动化断言 · MIT · v0.2.2 | [源码](https://github.com/maomao1OvO1/girlune) · [Release](https://github.com/maomao1OvO1/girlune/releases/tag/v0.2.2) |
 | ⭐ **Baigong · 工具袋** | 61 个浏览器小工具：压图、转格式、JSON、哈希、密码、单位换算、cron……打开就用 | 纯前端、文件不上传、不用注册、中/英/日三语、PWA 可离线 | [在线](https://tools.maomaowang.top/) · [源码](https://github.com/maomao1OvO1/baigong) |
-| ⭐ **CoverMill · 封面工坊** | 输入一次标题，一次生成抖音、小红书、视频号、B 站、公众号、视频封面六种尺寸 | 20 套模板 · 本地照片 · 中文自动排版 · ZIP 批量导出 · 单文件约 30 KB · MIT | 施工中 · [源码](https://github.com/maomao1OvO1/covermill) |
+| ⭐ **CoverMill · 封面工坊** | 输入一次标题，一次生成抖音、小红书、视频号、B 站、公众号、视频封面六种尺寸 | 20 套模板 · 本地照片 · 中文自动排版 · ZIP 批量导出 · 单文件约 30 KB · MIT | [在线](https://maomaowang.top/covermill/) · [源码](https://github.com/maomao1OvO1/covermill) |
 
 ### 🌐 网站与游戏
 
 | 项目 | 它能做什么 | 技术 / 特点 | 入口 |
 |---|---|---|---|
-| ⭐ **个人小站** | 自写自托管的个人主页；AI 余额查询盒、硬件测试大厅、音乐、相册、留言箱 | GitHub Pages · Firebase 登录/数据 · 反爬守卫 · 深色模式 · MIT | 施工中 · [源码](https://github.com/maomao1OvO1/maomao1OvO1.github.io) |
-| **《共鸣之塔》** | 原创像素塔防：元素共鸣、8 座塔、无尽模式 | Canvas 2D 逐帧渲染 · 零外部素材 | 施工中 · [源码](https://github.com/maomao1OvO1/maomao1OvO1.github.io) |
-| **小游戏大厅** | 2048、贪吃蛇、棋类等 8 款小游戏，全部带排行榜 | 纯前端 + Firestore · 在线排行榜 | 施工中 |
+| ⭐ **个人小站** | 自写自托管的个人主页；博客（文章/感言）、站长中心在线编辑文章/公告、公告栏、随机语录、AI 余额查询、硬件测试、音乐相册、留言箱 | GitHub Pages · Firebase Auth/Firestore · 反爬 v6 · TTS 模型外置 · 亮暗设计系统 · MIT | [主站](https://maomaowang.top/) · [博客](https://maomaowang.top/blog/) · [站长中心](https://maomaowang.top/owner/) · [源码](https://github.com/maomao1OvO1/maomao1OvO1.github.io) |
+| **《共鸣之塔》** | 原创像素塔防：元素共鸣、8 座塔、无尽模式 | Canvas 2D 逐帧渲染 · 零外部素材 | [在线玩](https://maomaowang.top/games/td/source/game.html) · [源码](https://github.com/maomao1OvO1/maomao1OvO1.github.io) |
+| **小游戏大厅** | 2048、贪吃蛇、棋类等 8 款小游戏，全部带排行榜 | 纯前端 + Firestore · 在线排行榜 | [在线](https://maomaowang.top/games.html) · [排行榜](https://maomaowang.top/games/ranking.html) |
 | ⭐ **磁力小矿工** | 给小朋友的磁力认知小游戏：三关判断 + 磁力画板 | 零依赖 · WebP 按需加载（首屏约 124 KB）· 单文件离线版 | [在线玩](https://minero-magnetico.maomaowang.top/) · [源码](https://github.com/maomao1OvO1/magnet-miner) |
-| **NFC 一贴就听** | 手机贴一下 NFC 挂件 → 网页播放器，十首歌随心切 | NFC / H5 · HLS 音频分片 · 离线缓存 · 锁屏/耳机控制 · Cloudflare Worker | 施工中 · [源码](https://github.com/maomao1OvO1/nfc-tap-9f3a) |
+| **NFC 一贴就听** | 手机贴一下 NFC 挂件 → 网页播放器，十首歌随心切 | NFC / H5 · HLS 音频分片 · 离线缓存 · 锁屏/耳机控制 · Cloudflare Worker | [在线](https://maomaowang.top/nfc-tap-9f3a/) · [源码](https://github.com/maomao1OvO1/nfc-tap-9f3a) |
 
 <details>
 <summary><b>📦 全部原创仓库速览</b></summary>
@@ -58,7 +58,7 @@
 | [girlune](https://github.com/maomao1OvO1/girlune) | 给家人也给自己用的离线极简经期记录 App：零权限、无广告、数据只存本机 |
 | [baigong](https://github.com/maomao1OvO1/baigong) | Baigong 工具袋：61 个纯前端本地工具 |
 | [covermill](https://github.com/maomao1OvO1/covermill) | CoverMill 封面工坊：一次输入、六种尺寸、本地批量导出 |
-| [maomao1OvO1.github.io](https://github.com/maomao1OvO1/maomao1OvO1.github.io) | 个人小站、原创塔防《共鸣之塔》、小游戏大厅与实验页面 |
+| [maomao1OvO1.github.io](https://github.com/maomao1OvO1/maomao1OvO1.github.io) | 个人小站：博客、站长中心、公告、随机语录、原创塔防《共鸣之塔》、小游戏大厅、硬件测试与实验页面 |
 | [magnet-miner](https://github.com/maomao1OvO1/magnet-miner) | 给小朋友的磁力认知小游戏 |
 | [nfc-tap-9f3a](https://github.com/maomao1OvO1/nfc-tap-9f3a) | NFC 一贴就听的网页播放器 |
 
@@ -174,7 +174,7 @@
 
 <br />
 
-<img src="https://img.shields.io/badge/%F0%9F%8C%90%20%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-%E6%96%BD%E5%B7%A5%E4%B8%AD-9CA3AF?style=for-the-badge&labelColor=4C1D95" alt="个人主页 · 施工中" />
+<a href="https://maomaowang.top"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-%E5%B7%B2%E4%B8%8A%E7%BA%BF-68D391?style=for-the-badge&labelColor=4C1D95" alt="个人主页 · 已上线" /></a>
 <a href="https://github.com/maomao1OvO1?tab=followers"><img src="https://img.shields.io/github/followers/maomao1OvO1?style=for-the-badge&label=%E5%85%B3%E6%B3%A8&color=FF6EC7&labelColor=4C1D95" alt="关注" /></a>
 <a href="https://github.com/maomao1OvO1?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmaomao1OvO1&query=%24.public_repos&label=%E4%BB%93%E5%BA%93&color=68D391&labelColor=4C1D95&style=for-the-badge&logo=github" alt="仓库数" /></a>
 <a href="https://github.com/maomao1OvO1/maomao1OvO1/blob/main/code-stats.json"><img src="https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/maomao1OvO1/maomao1OvO1/main/code-stats.json&query=%24.human&style=for-the-badge&color=4FD1C5&labelColor=4C1D95&label=%E4%BB%A3%E7%A0%81%E6%80%BB%E9%87%8F" alt="所有仓库代码总量" /></a>
@@ -190,7 +190,7 @@
 
 **写完了就上线。能开源的就开源。**
 
-<sub>源码都在上表对应的仓库里 · 主站施工中</sub>
+<sub>源码都在上表对应的仓库里 · 主站已上线 · 博客 / 站长中心 / 小游戏 / 硬件测试都在里面</sub>
 
 <br /><br />
 
