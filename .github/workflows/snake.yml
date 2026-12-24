@@ -35,5 +35,7 @@ jobs:
         with:
           target_branch: output
           build_dir: dist
+          author: "maomao1OvO1 <246803312+maomao1OvO1@users.noreply.github.com>"
+          committer: "maomao1OvO1 <246803312+maomao1OvO1@users.noreply.github.com>"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
