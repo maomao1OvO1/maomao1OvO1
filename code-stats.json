@@ -1,11 +1,11 @@
 {
-  "bytes": 7335003,
+  "bytes": 7341572,
   "human": "7.00 MiB",
   "repos": [
     {
       "name": "maomao1OvO1.github.io",
-      "bytes": 3642430,
-      "human": "3.47 MiB"
+      "bytes": 3648999,
+      "human": "3.48 MiB"
     },
     {
       "name": "baigong",
@@ -54,10 +54,10 @@
     }
   ],
   "languages": {
-    "HTML": 4280064,
-    "JavaScript": 2142608,
-    "Python": 582410,
-    "CSS": 254520,
+    "HTML": 4275807,
+    "JavaScript": 2154982,
+    "Python": 574386,
+    "CSS": 260996,
     "PowerShell": 41060,
     "Java": 27344,
     "Shell": 6058,
@@ -67,5 +67,5 @@
   "excluded_forks": [
     "kana-dojo"
   ],
-  "updated": "2026-12-24 07:56 UTC"
+  "updated": "2026-12-25 01:09 UTC"
 }

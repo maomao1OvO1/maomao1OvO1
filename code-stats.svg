@@ -2,11 +2,11 @@
 <rect x="0" y="0" width="900" height="470" rx="16" fill="#2D1B4E"/>
 <text x="28" y="36" fill="#C4B5FD" font-size="15">毛毛的代码总览</text>
 <text x="28" y="80" fill="#F5F3FF" font-size="34" font-weight="bold">7.00 MiB</text>
-<text x="28" y="104" fill="#C4B5FD" font-size="13">所有仓库代码总量 · 共 10 个仓库（已排除 fork） · 更新于 2026-12-24 07:56 UTC</text>
+<text x="28" y="104" fill="#C4B5FD" font-size="13">所有仓库代码总量 · 共 10 个仓库（已排除 fork） · 更新于 2026-12-25 01:09 UTC</text>
 <text x="28" y="137" fill="#F5F3FF" font-size="13">maomao1OvO1.github.io</text>
 <rect x="278" y="124" width="492" height="16" rx="8" fill="#3B2A5E"/>
 <rect x="278" y="124" width="492" height="16" rx="8" fill="#9F7AEA"/>
-<text x="782" y="137" fill="#C4B5FD" font-size="12">3.47 MiB</text>
+<text x="782" y="137" fill="#C4B5FD" font-size="12">3.48 MiB</text>
 <text x="28" y="167" fill="#F5F3FF" font-size="13">baigong</text>
 <rect x="278" y="154" width="492" height="16" rx="8" fill="#3B2A5E"/>
 <rect x="278" y="154" width="403" height="16" rx="8" fill="#68D391"/>
@@ -37,19 +37,19 @@
 <text x="782" y="347" fill="#C4B5FD" font-size="12">35.20 KiB</text>
 <text x="28" y="388" fill="#C4B5FD" font-size="13">语言占比</text>
 <rect x="28" y="398" width="492" height="18" rx="6" fill="#9F7AEA"/>
-<rect x="520" y="398" width="246" height="18" rx="6" fill="#68D391"/>
-<rect x="766" y="398" width="67" height="18" rx="6" fill="#FF6EC7"/>
-<rect x="833" y="398" width="29" height="18" rx="6" fill="#4FD1C5"/>
-<rect x="862" y="398" width="4" height="18" rx="6" fill="#FFD93D"/>
-<rect x="866" y="398" width="6" height="18" rx="6" fill="#F6AD55"/>
+<rect x="520" y="398" width="247" height="18" rx="6" fill="#68D391"/>
+<rect x="767" y="398" width="66" height="18" rx="6" fill="#FF6EC7"/>
+<rect x="833" y="398" width="30" height="18" rx="6" fill="#4FD1C5"/>
+<rect x="863" y="398" width="4" height="18" rx="6" fill="#FFD93D"/>
+<rect x="867" y="398" width="5" height="18" rx="6" fill="#F6AD55"/>
 <circle cx="33" cy="436" r="5" fill="#9F7AEA"/>
-<text x="44" y="440" fill="#C4B5FD" font-size="12">HTML 58.4%</text>
+<text x="44" y="440" fill="#C4B5FD" font-size="12">HTML 58.3%</text>
 <circle cx="183" cy="436" r="5" fill="#68D391"/>
-<text x="194" y="440" fill="#C4B5FD" font-size="12">JavaScript 29.2%</text>
+<text x="194" y="440" fill="#C4B5FD" font-size="12">JavaScript 29.4%</text>
 <circle cx="333" cy="436" r="5" fill="#FF6EC7"/>
-<text x="344" y="440" fill="#C4B5FD" font-size="12">Python 7.9%</text>
+<text x="344" y="440" fill="#C4B5FD" font-size="12">Python 7.8%</text>
 <circle cx="483" cy="436" r="5" fill="#4FD1C5"/>
-<text x="494" y="440" fill="#C4B5FD" font-size="12">CSS 3.5%</text>
+<text x="494" y="440" fill="#C4B5FD" font-size="12">CSS 3.6%</text>
 <circle cx="633" cy="436" r="5" fill="#FFD93D"/>
 <text x="644" y="440" fill="#C4B5FD" font-size="12">PowerShell 0.6%</text>
 <circle cx="33" cy="458" r="5" fill="#F6AD55"/>
