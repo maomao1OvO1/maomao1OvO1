@@ -8,7 +8,7 @@
 <br />
 
 <a href="https://maomaowang.top"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-%E5%B7%B2%E4%B8%8A%E7%BA%BF-68D391?style=for-the-badge&labelColor=4C1D95" alt="个人主页 · 已上线" /></a>
-<a href="https://github.com/maomao1OvO1?tab=repositories"><img src="https://img.shields.io/badge/GitHub-%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-9F7AEA?style=for-the-badge&logo=github&labelColor=4C1D95" alt="GitHub 公开仓库" /></a>
+<a href="https://github.com/maomao1OvO1?tab=repositories"><img src="https://img.shields.io/badge/GitHub-11%20%E4%B8%AA%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-9F7AEA?style=for-the-badge&logo=github&labelColor=4C1D95" alt="GitHub 公开仓库（11 个）" /></a>
 
 </div>
 
@@ -24,12 +24,14 @@
 
 桌面是 Windows 10 + Ubuntu 24.04 双系统，出门用 Android + Termux；日常排障、写代码和部署用 DeepSeek Harness，自己维护插件。
 
-- **个人网站**：[maomaowang.top](https://maomaowang.top/) —— 博客、原创塔防《共鸣之塔》、小游戏与排行榜、硬件测试、网页 TTS
+- **个人网站**：[maomaowang.top](https://maomaowang.top/) —— 博客与站长中心、8 款小游戏与排行榜、硬件与摄像头测试、网页 TTS、太阳系 3D
+- **《共鸣之塔》**：独立开源仓库 [`maomao-td`](https://github.com/maomao1OvO1/maomao-td) —— 原创像素塔防，9 座塔、91 种元素共鸣、无尽与每日挑战；[在线玩](https://maomaowang.top/maomao-td/source/game.html)（主站只剩入口/跳转）
 - **工具站**：[Baigong · 工具袋](https://tools.maomaowang.top/) —— 61 个在浏览器里跑完的在线小工具，文件不上传、不用注册，中 / 英 / 日三语，可安装为 PWA 离线使用
 
 ## 🔭 最近在做什么
 
-- **打磨个人网站**：博客与站长中心、原创塔防《共鸣之塔》、8 款带排行榜的小游戏、硬件与摄像头测试、浏览器本地合成的网页 TTS、太阳系 3D，还有全站自绘的「星屑软陶徽章」图标与游戏美术。
+- **打磨个人网站**：博客与站长中心、8 款带排行榜的小游戏、硬件与摄像头测试、浏览器本地合成的网页 TTS、太阳系 3D，还有全站自绘的「星屑软陶徽章」图标与游戏美术。
+- **维护《共鸣之塔》**：已迁到独立开源仓库 [`maomao-td`](https://github.com/maomao1OvO1/maomao-td) —— 9 座塔、91 种元素共鸣、无尽/每日挑战、图鉴与教学，纯 Canvas 2D + Web Audio、零外部素材，含 59 个 Node 测试。
 - **做顺手的小工具**：Baigong 工具袋、CoverMill 封面工坊、Windows 的「开盖音效」、Android 的「别装」「Girlune」「NFC 一贴就听」、给小朋友的「磁力小矿工」。
 - **写出来就上线**：每个项目的 README 都尽量把怎么用、怎么跑、限制在哪写清楚；能开源的就开源。
 
@@ -49,8 +51,8 @@
 
 | 项目 | 它能做什么 | 技术 / 特点 | 入口 |
 |---|---|---|---|
-| ⭐ **个人小站 · maomaowang.top** | 自写自托管的个人主页：博客与站长中心、原创塔防《共鸣之塔》、8 款带排行榜的小游戏、硬件与摄像头测试、浏览器本地合成的网页 TTS、太阳系 3D、音乐与相册 | 原生 HTML / CSS / JS（无框架）· GitHub Pages + Cloudflare · Firebase 登录与 Firestore · 深色模式 · MIT | [主站](https://maomaowang.top/) · [博客](https://maomaowang.top/blog/) · [站长中心](https://maomaowang.top/owner/) · [源码](https://github.com/maomao1OvO1/maomao1OvO1.github.io) |
-| **《共鸣之塔》** | 原创像素塔防：元素共鸣、8 座塔、强化卡、无尽模式、图鉴与每日挑战 | Canvas 2D 逐帧渲染 · 美术全部由代码绘制 · 可打包安卓 APK | [在线玩](https://maomaowang.top/games/td/source/game.html) · [源码说明](https://github.com/maomao1OvO1/maomao1OvO1.github.io/tree/main/games/td) |
+| ⭐ **个人小站 · maomaowang.top** | 自写自托管的个人主页：博客与站长中心、8 款带排行榜的小游戏、硬件与摄像头测试、浏览器本地合成的网页 TTS、太阳系 3D、音乐与相册（塔防只保留入口/跳转） | 原生 HTML / CSS / JS（无框架）· GitHub Pages + Cloudflare · Firebase 登录与 Firestore · 深色模式 · MIT | [主站](https://maomaowang.top/) · [博客](https://maomaowang.top/blog/) · [站长中心](https://maomaowang.top/owner/) · [源码](https://github.com/maomao1OvO1/maomao1OvO1.github.io) |
+| **《共鸣之塔》** | 原创像素塔防：元素共鸣、9 座塔、91 种共鸣、强化卡、无尽模式、每日挑战、图鉴与教学 | 独立开源仓库 `maomao-td` · 纯 Canvas 2D + Web Audio · 零外部图片/音频素材 · 22 个 JS 模块 · 59 个 Node 测试 · MIT · 可打包安卓 APK | [在线玩](https://maomaowang.top/maomao-td/source/game.html) · [源码](https://github.com/maomao1OvO1/maomao-td) |
 | ⭐ **小游戏大厅** | 2048、贪吃蛇、大鱼吃小鱼、打字、猜数字、五子棋、国际象棋、围棋 8 款小游戏，接入在线排行榜 | 纯前端 + Firestore · 原创「星屑软陶」游戏美术 | [在线玩](https://maomaowang.top/games.html) |
 | ⭐ **磁力小矿工** | 给小朋友的磁力认知小游戏：点一点，看磁铁能吸住什么；三关判断 + 磁力画板 | 纯前端，在本机浏览器里运行 | [在线玩](https://minero-magnetico.maomaowang.top/) · [源码](https://github.com/maomao1OvO1/magnet-miner) |
 | **NFC 一贴就听** | 手机贴一下 NFC 标签 → 自动打开网页播放器，十首歌随心切 | NFC / H5 · HLS 音频分片 · 离线缓存 · 锁屏 / 耳机控制 | [在线](https://maomaowang.top/nfc-tap-9f3a/) · [源码](https://github.com/maomao1OvO1/nfc-tap-9f3a) |
@@ -67,7 +69,8 @@
 | [girlune](https://github.com/maomao1OvO1/girlune) | 给家人也给自己用的离线极简经期记录 App：零权限、无广告、数据只存本机 |
 | [baigong](https://github.com/maomao1OvO1/baigong) | ToolPocket 工具袋：61 个纯前端本地工具，中 / 英 / 日三语、PWA 可离线 |
 | [covermill](https://github.com/maomao1OvO1/covermill) | CoverMill 封面工坊：一次输入、六种尺寸、本地批量导出 |
-| [maomao1OvO1.github.io](https://github.com/maomao1OvO1/maomao1OvO1.github.io) | 个人小站：博客与站长中心、原创塔防《共鸣之塔》、小游戏大厅、硬件测试、网页 TTS |
+| [maomao1OvO1.github.io](https://github.com/maomao1OvO1/maomao1OvO1.github.io) | 个人小站：博客与站长中心、小游戏大厅、硬件测试、网页 TTS（塔防只保留入口/跳转） |
+| [maomao-td](https://github.com/maomao1OvO1/maomao-td) | 《共鸣之塔》原创像素塔防：9 座塔、元素共鸣、无尽/每日挑战；独立开源仓库，[在线玩](https://maomaowang.top/maomao-td/source/game.html) |
 | [magnet-miner](https://github.com/maomao1OvO1/magnet-miner) | 给小朋友的磁力认知小游戏：三关判断 + 磁力画板 |
 | [nfc-tap-9f3a](https://github.com/maomao1OvO1/nfc-tap-9f3a) | NFC 一贴就听的网页播放器，十首歌、离线缓存 |
 | [maomao-site-assets](https://github.com/maomao1OvO1/maomao-site-assets) | 个人网站的公开静态资源（网页 TTS 模型），MIT |
