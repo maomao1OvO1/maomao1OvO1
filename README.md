@@ -24,13 +24,13 @@
 
 桌面是 Windows 10 + Ubuntu 24.04 双系统，出门用 Android + Termux；日常排障、写代码和部署用 DeepSeek Harness，自己维护插件。
 
-- **个人网站**：[maomaowang.top](https://maomaowang.top/) —— 博客与站长中心、8 款小游戏与排行榜、硬件与摄像头测试、网页 TTS、太阳系 3D
+- **个人网站**：[maomaowang.top](https://maomaowang.top/) —— 博客与站长中心、9 款小游戏与排行榜、硬件与摄像头测试、网页 TTS、太阳系 3D
 - **《共鸣之塔》**：独立开源仓库 [`maomao-td`](https://github.com/maomao1OvO1/maomao-td) —— 原创像素塔防，9 座塔、91 种元素共鸣、无尽与每日挑战；v9.22 APK 强制横屏 + 网页手机竖屏引导 / v9.21 安装修复（targetSdk 36）/ v9.20 新美术/教学引导 / 61 个 Node 测试；[在线玩](https://maomaowang.top/maomao-td/source/game.html) · [安卓 APK](https://github.com/maomao1OvO1/maomao-td/releases/download/td-v9.22/maomao-td-latest.apk) · [Release](https://github.com/maomao1OvO1/maomao-td/releases/tag/td-v9.22)（主站只剩入口/跳转）
 - **工具站**：[Baigong · 工具袋](https://tools.maomaowang.top/) —— 61 个在浏览器里跑完的在线小工具，文件不上传、不用注册，中 / 英 / 日三语，可安装为 PWA 离线使用
 
 ## 🔭 最近在做什么
 
-- **打磨个人网站**：博客与站长中心、8 款带排行榜的小游戏、硬件与摄像头测试、浏览器本地合成的网页 TTS、太阳系 3D，还有全站自绘的「星屑软陶徽章」图标与游戏美术。
+- **打磨个人网站**：博客与站长中心、9 款带排行榜的小游戏、硬件与摄像头测试、浏览器本地合成的网页 TTS、太阳系 3D，还有全站自绘的「星屑软陶徽章」图标与游戏美术。
 - **维护《共鸣之塔》**：已迁到独立开源仓库 [`maomao-td`](https://github.com/maomao1OvO1/maomao-td) —— 9 座塔、91 种元素共鸣、无尽/每日挑战、图鉴与教学，纯 Canvas 2D + Web Audio、零外部素材，含 61 个 Node 测试；v9.20 新美术、首局教学、390 竖屏面板与开局经济修复；v9.21 把 APK targetSdk 升到 36 修复 Android 15/16 无法安装；v9.22 APK 强制横屏、网页版手机竖屏全屏引导（转横屏自动恢复）；网页版保留返回主站、APK 没有。
 - **做顺手的小工具**：Baigong 工具袋、CoverMill 封面工坊、Windows 的「开盖音效」、Android 的「别装」「Girlune」「NFC 一贴就听」、给小朋友的「磁力小矿工」。
 - **写出来就上线**：每个项目的 README 都尽量把怎么用、怎么跑、限制在哪写清楚；能开源的就开源。
@@ -51,9 +51,9 @@
 
 | 项目 | 它能做什么 | 技术 / 特点 | 入口 |
 |---|---|---|---|
-| ⭐ **个人小站 · maomaowang.top** | 自写自托管的个人主页：博客与站长中心、8 款带排行榜的小游戏、硬件与摄像头测试、浏览器本地合成的网页 TTS、太阳系 3D、音乐与相册（塔防只保留入口/跳转） | 原生 HTML / CSS / JS（无框架）· GitHub Pages + Cloudflare · Firebase 登录与 Firestore · 深色模式 · MIT | [主站](https://maomaowang.top/) · [博客](https://maomaowang.top/blog/) · [站长中心](https://maomaowang.top/owner/) · [源码](https://github.com/maomao1OvO1/maomao1OvO1.github.io) |
+| ⭐ **个人小站 · maomaowang.top** | 自写自托管的个人主页：博客与站长中心、9 款带排行榜的小游戏、硬件与摄像头测试、浏览器本地合成的网页 TTS、太阳系 3D、音乐与相册（塔防只保留入口/跳转） | 原生 HTML / CSS / JS（无框架）· GitHub Pages + Cloudflare · Firebase 登录与 Firestore · 深色模式 · MIT | [主站](https://maomaowang.top/) · [博客](https://maomaowang.top/blog/) · [站长中心](https://maomaowang.top/owner/) · [源码](https://github.com/maomao1OvO1/maomao1OvO1.github.io) |
 | **《共鸣之塔》** | 原创像素塔防：元素共鸣、9 座塔、91 种共鸣、强化卡、无尽模式、每日挑战、图鉴与教学；v9.22 强制横屏/竖屏引导；v9.21 安装修复；v9.20 新美术/首局教学/390 竖屏面板 | 独立开源仓库 `maomao-td` · 纯 Canvas 2D + Web Audio · 零外部图片/音频素材 · 22 个 JS 模块 · 61 个 Node 测试 · MIT · 可打包安卓 APK（APK 强制横屏、无返回主站） | [在线玩](https://maomaowang.top/maomao-td/source/game.html) · [安卓 APK](https://github.com/maomao1OvO1/maomao-td/releases/download/td-v9.22/maomao-td-latest.apk) · [Release](https://github.com/maomao1OvO1/maomao-td/releases/tag/td-v9.22) · [源码](https://github.com/maomao1OvO1/maomao-td) |
-| ⭐ **小游戏大厅** | 2048、贪吃蛇、大鱼吃小鱼、打字、猜数字、五子棋、国际象棋、围棋 8 款小游戏，接入在线排行榜 | 纯前端 + Firestore · 原创「星屑软陶」游戏美术 | [在线玩](https://maomaowang.top/games.html) |
+| ⭐ **小游戏大厅** | 2048、贪吃蛇、大鱼吃小鱼、打字、猜数字、五子棋、国际象棋、围棋、井字棋（消失版）9 款小游戏，接入在线排行榜 | 纯前端 + Firestore · 原创「星屑软陶」游戏美术 | [在线玩](https://maomaowang.top/games.html) |
 | ⭐ **磁力小矿工** | 给小朋友的磁力认知小游戏：点一点，看磁铁能吸住什么；三关判断 + 磁力画板 | 纯前端，在本机浏览器里运行 | [在线玩](https://minero-magnetico.maomaowang.top/) · [源码](https://github.com/maomao1OvO1/magnet-miner) |
 | **NFC 一贴就听** | 手机贴一下 NFC 标签 → 自动打开网页播放器，十首歌随心切 | NFC / H5 · HLS 音频分片 · 离线缓存 · 锁屏 / 耳机控制 | [在线](https://maomaowang.top/nfc-tap-9f3a/) · [源码](https://github.com/maomao1OvO1/nfc-tap-9f3a) |
 
