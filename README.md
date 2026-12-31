@@ -151,8 +151,8 @@
      —— 数字 + 各仓库条形 + 语言占比都在一张图里，一眼能看出大小差距 -->
 <img src="code-stats.svg" width="100%" alt="所有仓库代码总览" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=maomao1OvO1&show_icons=true&hide_border=true&bg_color=4C1D95&border_color=FF6EC7&title_color=FF6EC7&icon_color=68D391&text_color=F5F3FF&ring_color=9F7AEA" height="165" alt="GitHub 统计" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maomao1OvO1&layout=compact&hide_border=true&bg_color=4C1D95&border_color=FF6EC7&title_color=FF6EC7&icon_color=68D391&text_color=F5F3FF&langs_count=8" height="165" alt="语言分布" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=maomao1OvO1&bg_color=4C1D95&title_color=FF6EC7&text_color=F5F3FF&icon_color=68D391&border_color=FF6EC7" height="165" alt="GitHub 统计" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=maomao1OvO1&bg_color=4C1D95&title_color=FF6EC7&text_color=F5F3FF&icon_color=68D391&border_color=FF6EC7" height="165" alt="语言分布" />
 
 <img src="https://streak-stats.demolab.com/?user=maomao1OvO1&hide_border=true&background=4C1D95&border=FF6EC7&ring=FF6EC7&fire=FFD93D&currStreakLabel=68D391&sideLabels=F5F3FF&dates=D8B4FE&currStreakNum=9F7AEA" height="160" alt="连续贡献" />
 
@@ -176,16 +176,16 @@
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=maomao1OvO1&bg_color=4C1D95&title_color=FF6EC7&text_color=F5F3FF&icon_color=68D391&border_color=FF6EC7" width="100%" alt="统计总览" />
 
 <a href="https://github.com/maomao1OvO1/maomao1OvO1.github.io">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=maomao1OvO1&repo=maomao1OvO1.github.io&bg_color=4C1D95&title_color=FF6EC7&text_color=F5F3FF&icon_color=68D391&border_color=FF6EC7" height="180" alt="星屑小站源码仓库" />
+<img src="https://opengraph.githubassets.com/1/maomao1OvO1/maomao1OvO1.github.io" height="180" alt="星屑小站源码仓库" />
 </a>
 <a href="https://github.com/maomao1OvO1/biezhuang">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=maomao1OvO1&repo=biezhuang&bg_color=4C1D95&title_color=FF6EC7&text_color=F5F3FF&icon_color=68D391&border_color=FF6EC7" height="180" alt="别装 BieZhuang" />
+<img src="https://opengraph.githubassets.com/1/maomao1OvO1/biezhuang" height="180" alt="别装 BieZhuang" />
 </a>
 <a href="https://github.com/maomao1OvO1/lid-open-sound">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=maomao1OvO1&repo=lid-open-sound&bg_color=4C1D95&title_color=FF6EC7&text_color=F5F3FF&icon_color=68D391&border_color=FF6EC7" height="180" alt="开盖音效 lid-open-sound" />
+<img src="https://opengraph.githubassets.com/1/maomao1OvO1/lid-open-sound" height="180" alt="开盖音效 lid-open-sound" />
 </a>
 <a href="https://github.com/maomao1OvO1/girlune">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=maomao1OvO1&repo=girlune&bg_color=4C1D95&title_color=FF6EC7&text_color=F5F3FF&icon_color=68D391&border_color=FF6EC7" height="180" alt="Girlune 给每一个女孩的离线经期记录" />
+<img src="https://opengraph.githubassets.com/1/maomao1OvO1/girlune" height="180" alt="Girlune 给每一个女孩的离线经期记录" />
 </a>
 
 <br />
