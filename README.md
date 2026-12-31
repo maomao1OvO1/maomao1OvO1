@@ -7,8 +7,8 @@
 
 <br />
 
-<a href="https://maomaowang.top"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-%E5%B7%B2%E4%B8%8A%E7%BA%BF-68D391?style=for-the-badge&labelColor=4C1D95" alt="个人主页 · 已上线" /></a>
-<a href="https://github.com/maomao1OvO1?tab=repositories"><img src="https://img.shields.io/badge/GitHub-11%20%E4%B8%AA%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-9F7AEA?style=for-the-badge&logo=github&labelColor=4C1D95" alt="GitHub 公开仓库（11 个）" /></a>
+<a href="https://maomaowang.top"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%E6%98%9F%E5%B1%91%E5%B0%8F%E7%AB%99-%E5%B7%B2%E4%B8%8A%E7%BA%BF-68D391?style=for-the-badge&labelColor=4C1D95" alt="星屑小站 · 已上线" /></a>
+<a href="https://github.com/maomao1OvO1?tab=repositories"><img src="https://img.shields.io/badge/GitHub-12%20%E4%B8%AA%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-9F7AEA?style=for-the-badge&logo=github&labelColor=4C1D95" alt="GitHub 公开仓库（12 个）" /></a>
 
 </div>
 
@@ -24,13 +24,13 @@
 
 桌面是 Windows 10 + Ubuntu 24.04 双系统，出门用 Android + Termux；日常排障、写代码和部署用 DeepSeek Harness，自己维护插件。
 
-- **个人网站**：[maomaowang.top](https://maomaowang.top/) —— 博客与站长中心、9 款小游戏与排行榜、硬件与摄像头测试、网页 TTS、太阳系 3D
+- **星屑小站**：[maomaowang.top](https://maomaowang.top/) —— 博客与站长中心（站长通行密钥登录）、13 款小游戏（8 款联机、其中 9 款接入排行榜）、硬件与摄像头测试、网页 TTS、太阳系 3D；原创「星屑软陶」图标与游戏美术、紫色星芒头像/站标
 - **《共鸣之塔》**：独立开源仓库 [`maomao-td`](https://github.com/maomao1OvO1/maomao-td) —— 原创像素塔防，9 座塔、91 种元素共鸣、无尽与每日挑战；v9.22 APK 强制横屏 + 网页手机竖屏引导 / v9.21 安装修复（targetSdk 36）/ v9.20 新美术/教学引导 / 61 个 Node 测试；[在线玩](https://maomaowang.top/maomao-td/source/game.html) · [安卓 APK](https://github.com/maomao1OvO1/maomao-td/releases/download/td-v9.22/maomao-td-latest.apk) · [Release](https://github.com/maomao1OvO1/maomao-td/releases/tag/td-v9.22)（主站只剩入口/跳转）
 - **工具站**：[Baigong · 工具袋](https://tools.maomaowang.top/) —— 61 个在浏览器里跑完的在线小工具，文件不上传、不用注册，中 / 英 / 日三语，可安装为 PWA 离线使用
 
 ## 🔭 最近在做什么
 
-- **打磨个人网站**：博客与站长中心、9 款带排行榜的小游戏、硬件与摄像头测试、浏览器本地合成的网页 TTS、太阳系 3D，还有全站自绘的「星屑软陶徽章」图标与游戏美术。
+- **打磨星屑小站**：博客与站长中心（站长通行密钥登录）、13 款小游戏（8 款联机、其中 9 款接入在线排行榜）、硬件与摄像头测试、浏览器本地合成的网页 TTS、太阳系 3D，还有全站自绘的「星屑软陶徽章」图标与游戏美术、紫色星芒头像/站标。
 - **维护《共鸣之塔》**：已迁到独立开源仓库 [`maomao-td`](https://github.com/maomao1OvO1/maomao-td) —— 9 座塔、91 种元素共鸣、无尽/每日挑战、图鉴与教学，纯 Canvas 2D + Web Audio、零外部素材，含 61 个 Node 测试；v9.20 新美术、首局教学、390 竖屏面板与开局经济修复；v9.21 把 APK targetSdk 升到 36 修复 Android 15/16 无法安装；v9.22 APK 强制横屏、网页版手机竖屏全屏引导（转横屏自动恢复）；网页版保留返回主站、APK 没有。
 - **做顺手的小工具**：Baigong 工具袋、CoverMill 封面工坊、Windows 的「开盖音效」、Android 的「别装」「Girlune」「NFC 一贴就听」、给小朋友的「磁力小矿工」。
 - **写出来就上线**：每个项目的 README 都尽量把怎么用、怎么跑、限制在哪写清楚；能开源的就开源。
@@ -51,9 +51,9 @@
 
 | 项目 | 它能做什么 | 技术 / 特点 | 入口 |
 |---|---|---|---|
-| ⭐ **个人小站 · maomaowang.top** | 自写自托管的个人主页：博客与站长中心、9 款带排行榜的小游戏、硬件与摄像头测试、浏览器本地合成的网页 TTS、太阳系 3D、音乐与相册（塔防只保留入口/跳转） | 原生 HTML / CSS / JS（无框架）· GitHub Pages + Cloudflare · Firebase 登录与 Firestore · 深色模式 · MIT | [主站](https://maomaowang.top/) · [博客](https://maomaowang.top/blog/) · [站长中心](https://maomaowang.top/owner/) · [源码](https://github.com/maomao1OvO1/maomao1OvO1.github.io) |
+| ⭐ **星屑小站 · maomaowang.top** | 自写自托管的小站：博客与站长中心（站长通行密钥登录）、13 款小游戏（8 款联机、其中 9 款接入排行榜）、硬件与摄像头测试、浏览器本地合成的网页 TTS、太阳系 3D、音乐与相册（塔防只保留入口/跳转）；原创「星屑软陶」图标/游戏美术与紫色星芒头像/站标 | 原生 HTML / CSS / JS（无框架）· GitHub Pages + Cloudflare · Firebase 登录与 Firestore · 站长通行密钥登录 · 深色模式 · MIT | [主站](https://maomaowang.top/) · [博客](https://maomaowang.top/blog/) · [站长中心](https://maomaowang.top/owner/) · [源码](https://github.com/maomao1OvO1/maomao1OvO1.github.io) |
 | **《共鸣之塔》** | 原创像素塔防：元素共鸣、9 座塔、91 种共鸣、强化卡、无尽模式、每日挑战、图鉴与教学；v9.22 强制横屏/竖屏引导；v9.21 安装修复；v9.20 新美术/首局教学/390 竖屏面板 | 独立开源仓库 `maomao-td` · 纯 Canvas 2D + Web Audio · 零外部图片/音频素材 · 22 个 JS 模块 · 61 个 Node 测试 · MIT · 可打包安卓 APK（APK 强制横屏、无返回主站） | [在线玩](https://maomaowang.top/maomao-td/source/game.html) · [安卓 APK](https://github.com/maomao1OvO1/maomao-td/releases/download/td-v9.22/maomao-td-latest.apk) · [Release](https://github.com/maomao1OvO1/maomao-td/releases/tag/td-v9.22) · [源码](https://github.com/maomao1OvO1/maomao-td) |
-| ⭐ **小游戏大厅** | 2048、贪吃蛇、大鱼吃小鱼、打字、猜数字、五子棋、国际象棋、围棋、井字棋（消失版）9 款小游戏，接入在线排行榜 | 纯前端 + Firestore · 原创「星屑软陶」游戏美术 | [在线玩](https://maomaowang.top/games.html) |
+| ⭐ **小游戏大厅** | 2048、贪吃蛇、大鱼吃小鱼、打字测试、猜数字、五子棋、国际象棋、围棋、井字棋（消失版）、飞行棋、大富翁、军旗、中国象棋 13 款小游戏；8 款联机，其中 9 款接入在线排行榜（飞行棋、大富翁、军旗、中国象棋不接榜） | 纯前端 + Firestore · 原创「星屑软陶」游戏美术 · 8 款联机 | [在线玩](https://maomaowang.top/games.html) |
 | ⭐ **磁力小矿工** | 给小朋友的磁力认知小游戏：点一点，看磁铁能吸住什么；三关判断 + 磁力画板 | 纯前端，在本机浏览器里运行 | [在线玩](https://minero-magnetico.maomaowang.top/) · [源码](https://github.com/maomao1OvO1/magnet-miner) |
 | **NFC 一贴就听** | 手机贴一下 NFC 标签 → 自动打开网页播放器，十首歌随心切 | NFC / H5 · HLS 音频分片 · 离线缓存 · 锁屏 / 耳机控制 | [在线](https://maomaowang.top/nfc-tap-9f3a/) · [源码](https://github.com/maomao1OvO1/nfc-tap-9f3a) |
 
@@ -69,11 +69,11 @@
 | [girlune](https://github.com/maomao1OvO1/girlune) | 给家人也给自己用的离线极简经期记录 App：零权限、无广告、数据只存本机 |
 | [baigong](https://github.com/maomao1OvO1/baigong) | ToolPocket 工具袋：61 个纯前端本地工具，中 / 英 / 日三语、PWA 可离线 |
 | [covermill](https://github.com/maomao1OvO1/covermill) | CoverMill 封面工坊：一次输入、六种尺寸、本地批量导出 |
-| [maomao1OvO1.github.io](https://github.com/maomao1OvO1/maomao1OvO1.github.io) | 个人小站：博客与站长中心、小游戏大厅、硬件测试、网页 TTS（塔防只保留入口/跳转） |
+| [maomao1OvO1.github.io](https://github.com/maomao1OvO1/maomao1OvO1.github.io) | 星屑小站：博客与站长中心、13 款小游戏（8 款联机、其中 9 款接入排行榜）、硬件测试、网页 TTS（塔防只保留入口/跳转） |
 | [maomao-td](https://github.com/maomao1OvO1/maomao-td) | 《共鸣之塔》原创像素塔防：9 座塔、元素共鸣、无尽/每日挑战；v9.22 强制横屏与竖屏引导/v9.21 安装修复/v9.20 新美术/教学/61 个 Node 测试；独立开源仓库，[在线玩](https://maomaowang.top/maomao-td/source/game.html) · [Release（APK/源码包）](https://github.com/maomao1OvO1/maomao-td/releases/tag/td-v9.22) |
 | [magnet-miner](https://github.com/maomao1OvO1/magnet-miner) | 给小朋友的磁力认知小游戏：三关判断 + 磁力画板 |
 | [nfc-tap-9f3a](https://github.com/maomao1OvO1/nfc-tap-9f3a) | NFC 一贴就听的网页播放器，十首歌、离线缓存 |
-| [maomao-site-assets](https://github.com/maomao1OvO1/maomao-site-assets) | 个人网站的公开静态资源（网页 TTS 模型），MIT |
+| [maomao-site-assets](https://github.com/maomao1OvO1/maomao-site-assets) | 星屑小站的公开静态资源（网页 TTS 模型），MIT |
 | [maomao1OvO1](https://github.com/maomao1OvO1/maomao1OvO1) | 这个 GitHub 个人主页的配置与自动更新的数据图 |
 
 <sub>另有学习用 fork <a href="https://github.com/maomao1OvO1/kana-dojo">kana-dojo</a>（上游 <a href="https://github.com/lingdojo/kana-dojo">lingdojo/kana-dojo</a>，AGPL-3.0），非原创作品。</sub>
@@ -83,7 +83,7 @@
 ## 🏗 工程实践
 
 - **本地优先**：工具袋、CoverMill、磁力小矿工、开盖音效、Girlune 都尽量在本地完成，不联网、不上传、不注册；必须联网的地方才接 Firebase / Cloudflare Workers。
-- **能小就别复杂**：工具袋和 CoverMill 都是纯前端；CoverMill 整站只有一个 HTML 文件；个人小站是原生 HTML / CSS / JS，没有前端框架；网页 TTS 在浏览器里本地合成，文字不上传。
+- **能小就别复杂**：工具袋和 CoverMill 都是纯前端；CoverMill 整站只有一个 HTML 文件；星屑小站是原生 HTML / CSS / JS，没有前端框架；网页 TTS 在浏览器里本地合成，文字不上传。
 - **自己写、自己托管**：静态站放 GitHub Pages；接口需要代理就用 Cloudflare Workers；实时数据用 Firestore 或自建 Node 服务；代码统计和贡献图交给 GitHub Actions 每天重算。
 - **开源和风险都摊开说**：常用 MIT；涉及系统权限的工具（如「别装」）在 README 顶部把风险、适用设备、恢复方法写清楚，不隐藏实现。
 - **跨设备开发**：Windows 10 + Ubuntu 24.04 双系统同盘，D 盘共用；出门用 Android + Termux 接着写，长任务 SSH 扔回电脑跑，ADB / Shizuku 管设备。
@@ -176,7 +176,7 @@
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=maomao1OvO1&bg_color=4C1D95&title_color=FF6EC7&text_color=F5F3FF&icon_color=68D391&border_color=FF6EC7" width="100%" alt="统计总览" />
 
 <a href="https://github.com/maomao1OvO1/maomao1OvO1.github.io">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=maomao1OvO1&repo=maomao1OvO1.github.io&bg_color=4C1D95&title_color=FF6EC7&text_color=F5F3FF&icon_color=68D391&border_color=FF6EC7" height="180" alt="毛毛的个人主页仓库" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=maomao1OvO1&repo=maomao1OvO1.github.io&bg_color=4C1D95&title_color=FF6EC7&text_color=F5F3FF&icon_color=68D391&border_color=FF6EC7" height="180" alt="星屑小站源码仓库" />
 </a>
 <a href="https://github.com/maomao1OvO1/biezhuang">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=maomao1OvO1&repo=biezhuang&bg_color=4C1D95&title_color=FF6EC7&text_color=F5F3FF&icon_color=68D391&border_color=FF6EC7" height="180" alt="别装 BieZhuang" />
@@ -190,7 +190,7 @@
 
 <br />
 
-<a href="https://maomaowang.top"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-%E5%B7%B2%E4%B8%8A%E7%BA%BF-68D391?style=for-the-badge&labelColor=4C1D95" alt="个人主页 · 已上线" /></a>
+<a href="https://maomaowang.top"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%E6%98%9F%E5%B1%91%E5%B0%8F%E7%AB%99-%E5%B7%B2%E4%B8%8A%E7%BA%BF-68D391?style=for-the-badge&labelColor=4C1D95" alt="星屑小站 · 已上线" /></a>
 <a href="https://github.com/maomao1OvO1?tab=followers"><img src="https://img.shields.io/github/followers/maomao1OvO1?style=for-the-badge&label=%E5%85%B3%E6%B3%A8&color=FF6EC7&labelColor=4C1D95" alt="关注" /></a>
 <a href="https://github.com/maomao1OvO1?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmaomao1OvO1&query=%24.public_repos&label=%E4%BB%93%E5%BA%93&color=68D391&labelColor=4C1D95&style=for-the-badge&logo=github" alt="仓库数" /></a>
 <a href="https://github.com/maomao1OvO1/maomao1OvO1/blob/main/code-stats.json"><img src="https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/maomao1OvO1/maomao1OvO1/main/code-stats.json&query=%24.human&style=for-the-badge&color=4FD1C5&labelColor=4C1D95&label=%E4%BB%A3%E7%A0%81%E6%80%BB%E9%87%8F" alt="所有仓库代码总量" /></a>
@@ -207,7 +207,7 @@
 
 **写完了就上线。能开源的就开源。**
 
-<sub>源码都在上表对应的仓库里 · <a href="https://maomaowang.top/">maomaowang.top</a></sub>
+<sub>源码都在上表对应的仓库里 · <a href="https://maomaowang.top/">星屑小站 · maomaowang.top</a></sub>
 
 <br /><br />
 
