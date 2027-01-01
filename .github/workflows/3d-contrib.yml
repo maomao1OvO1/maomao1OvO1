@@ -1,30 +1,37 @@
-# ════════════════════════════════════════════════════════════════════
-# 3D 贡献图：把贡献格子堆成 3D 山，生成 SVG 提交回本仓库
-#   产出在 assets/profile-3d-contrib/ 下 → README 直接引用
-# 创建：2026-10-06（小鲸）
-# ════════════════════════════════════════════════════════════════════
+# 用 yoshi389111/github-profile-3d-contrib 把 GitHub 贡献日历画成 3D 柱状 SVG。
+#
+# 触发：每天 UTC 00:30（北京时间 08:30）定时运行；可在 Actions 页面手动运行。
+# 权限：contents: write，供后面的步骤把生成的 SVG 提交回默认分支。
+# 产物：仓库根目录 profile-3d-contrib/ 下的 profile-*.svg，由上游 action 生成，README 引用其中的
+#       profile-season-animate.svg；这些 SVG 不手改，内容以 action 的输出为准。
+# 注意：上游 action 用 @latest 引用，版本随上游更新；若产物路径或文件名变化，需要同步检查 README 的引用。
 name: 生成 3D 贡献图
 
 on:
   schedule:
-    - cron: "30 0 * * *"     # 每天 UTC 0:30 跑一次
-  workflow_dispatch:
+    - cron: "30 0 * * *"     # 每天 UTC 00:30（北京时间 08:30）运行
+  workflow_dispatch:          # 可在 Actions 页面手动触发
 
 permissions:
-  contents: write
+  contents: write            # 提交生成的 SVG 需要写权限
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-latest     # GitHub 托管的 Ubuntu 运行器
     steps:
+      # 先检出本仓库，action 生成的 SVG 会写进检出目录。
       - uses: actions/checkout@v4
 
+      # 上游 action 读取 GITHUB_TOKEN 获取贡献数据，把 SVG 输出到仓库根目录的 profile-3d-contrib/；
+      # USERNAME 传仓库所有者登录名，作为统计对象。
       - name: 生成 3D 贡献图
         uses: yoshi389111/github-profile-3d-contrib@latest
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # Actions 注入的临时令牌，用于读取贡献数据
+          USERNAME: ${{ github.repository_owner }}     # 仓库所有者登录名
 
+      # git add -A . 把 action 生成或更新的文件全部暂存（也包括被删除的文件）。
+      # 没有可提交内容时 git commit 返回非 0，用 || exit 0 让工作流成功结束并跳过 push；有变化才推送。
       - name: 提交回仓库
         run: |
           git config user.name  "maomao1OvO1"

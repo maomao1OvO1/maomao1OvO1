@@ -1,35 +1,45 @@
-# ════════════════════════════════════════════════════════════════════
-# 贡献贪吃蛇：机器人每天自动画一次「小蛇吃掉今年的贡献格子」
-#   产出 SVG 推到 output 分支 → README 用 raw 链接引用
-#   公开仓库跑 Actions 免费，不花钱
-# 创建：2026-10-06（小鲸）
-# ════════════════════════════════════════════════════════════════════
+# 用 Platane/snk 生成贡献贪吃蛇 SVG，并把产物发布到 output 分支供 README 引用。
+#
+# 触发：每天 UTC 00:00（北京时间 08:00）定时运行；可在 Actions 页面手动运行；
+#       每次推送到 main 分支也会运行。
+# 权限：contents: write，供发布步骤推送到 output 分支。
+# 产物：output 分支根目录的 snake.svg 与 snake-dark.svg，来自 snk 写入 dist/ 的两个文件。
+# 注意：main 分支不保存贪吃蛇文件，README 通过 raw.githubusercontent.com 指向 output 分支；
+#       自动更新 main 的其他工作流提交后也会触发本工作流，属于预期行为。
 name: 生成贡献贪吃蛇
 
 on:
   schedule:
-    - cron: "0 0 * * *"      # 每天 UTC 0 点（北京时间早 8 点）跑一次
-  workflow_dispatch:          # 也能在 Actions 页面手动点一下就跑
+    - cron: "0 0 * * *"      # 每天 UTC 00:00（北京时间 08:00）运行
+  workflow_dispatch:          # 也能在 Actions 页面手动触发
   push:
-    branches: [main]
+    branches: [main]          # 推送到 main 时也生成一次（自动更新提交同样会触发）
 
 permissions:
-  contents: write
+  contents: write            # 推送 output 分支需要写权限
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-latest     # GitHub 托管的 Ubuntu 运行器
     steps:
+      # 检出本仓库，后续步骤在当前工作目录下读写 dist/。
       - uses: actions/checkout@v4
 
+      # outputs 的每一行是一个输出文件，? 后面是传给 snk 的查询参数；颜色值里的 # 号是参数的一部分，不是 YAML 注释。
+      # 第一行用自定义配色：color_snake 是蛇身颜色，color_dots 是从低到高的 5 档贡献格子颜色；
+      # 第二行用 GitHub 深色主题的调色板。文件先写到 dist/，下一步整体发布到 output 分支根目录。
+      # 文件和配色改动会影响 README 里引用的贪吃蛇外观。
       - name: 用 Platane/snk 生成贪吃蛇
         uses: Platane/snk@v3
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: ${{ github.repository_owner }}   # 统计的 GitHub 登录名
           outputs: |
             dist/snake.svg?color_snake=#FF6EC7&color_dots=#2D1B4E,#9F7AEA,#4FD1C5,#68D391,#FFD93D
             dist/snake-dark.svg?palette=github-dark
 
+      # 把 dist/ 目录的内容发布到 output 分支：build_dir 是源目录，target_branch 是目标分支。
+      # author/committer 填固定身份，只影响 output 分支自动提交的作者信息；GITHUB_TOKEN 提供推送权限。
+      # output 分支只保存生成的 SVG，README 的 raw 链接指向这里，main 分支不会产生这些文件。
       - name: 推到 output 分支
         uses: crazy-max/ghaction-github-pages@v4
         with:
@@ -38,4 +48,4 @@ jobs:
           author: "maomao1OvO1 <246803312+maomao1OvO1@users.noreply.github.com>"
           committer: "maomao1OvO1 <246803312+maomao1OvO1@users.noreply.github.com>"
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # 推送 output 分支所需的临时令牌

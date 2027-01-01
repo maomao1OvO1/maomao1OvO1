@@ -1,16 +1,18 @@
-# ════════════════════════════════════════════════════════════════════
-# 代码总量统计：把「所有仓库」的代码量算出来，写进 code-stats.json
-#   产出：仓库根目录的 code-stats.json → 主页 README 那枚「代码总量」徽章读它
-#   口径：GitHub linguist（只算被识别成语言的文件），已排除 fork
-#   公开仓库跑 Actions 免费，不花钱
-#   创建：2026-10-07（小鲸）
-# ════════════════════════════════════════════════════════════════════
+# 每天统计本仓库所有者名下公开仓库的代码总量，生成 code-stats.json 与 code-stats.svg 并提交回默认分支。
+#
+# 触发：每天 UTC 21:00 定时运行（cron 五段依次为分、时、日、月、周）；可在 Actions 页面手动运行；
+#       修改 scripts/code_stats.py 或本文件并推送到默认分支时也会运行。
+# 权限：contents: write 让 Actions 注入的临时 GITHUB_TOKEN 能提交结果，不是个人访问令牌。
+# 产物：仓库根目录的 code-stats.json（README 的「代码总量」徽章读 human 字段）与 code-stats.svg。
+# 口径：GitHub linguist 返回的语言字节数，排除 fork，只统计公开仓库；细节见 scripts/code_stats.py 文件头。
+# 注意：push 的 paths 只列脚本与本文件，自动提交的产物不会再次触发本工作流，避免循环提交；
+#       脚本用相对路径写文件，必须在仓库根目录执行（run 步骤默认就在仓库根目录）。
 name: 统计代码总量
 
 on:
   schedule:
-    - cron: "0 21 * * *"     # 每天 UTC 21:00（北京时间次日 05:00）自动跑一次
-  workflow_dispatch:          # 也能在 Actions 页面手动点一下就跑
+    - cron: "0 21 * * *"     # 每天 UTC 21:00（北京时间次日 05:00）自动运行
+  workflow_dispatch:          # 也能在 Actions 页面手动触发
   push:
     paths:                    # 脚本或本文件被改动时也跑一次
       - "scripts/code_stats.py"
@@ -21,16 +23,20 @@ permissions:
 
 jobs:
   count:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-latest     # GitHub 托管的 Ubuntu 环境自带 python3 与 git
     steps:
+      # 先检出本仓库，脚本与提交步骤都在检出目录里进行。
       - uses: actions/checkout@v4
 
+      # 调 GitHub REST API 统计公开仓库的语言字节数；GITHUB_TOKEN 是临时令牌，OWNER 是仓库所有者登录名。
       - name: 统计所有仓库的代码量
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OWNER: ${{ github.repository_owner }}
         run: python3 scripts/code_stats.py
 
+      # 暂存区没有差异时 git diff --staged --quiet 返回 0，进入跳过提交分支；
+      # 产物带 UTC 更新时间，通常每次运行都有差异并产生一次提交。
       - name: 提交回仓库
         run: |
           git config user.name  "maomao1OvO1"

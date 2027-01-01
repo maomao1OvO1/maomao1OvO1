@@ -8,7 +8,7 @@
 <br />
 
 <a href="https://maomaowang.top"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%E6%98%9F%E5%B1%91%E5%B0%8F%E7%AB%99-%E5%B7%B2%E4%B8%8A%E7%BA%BF-68D391?style=for-the-badge&labelColor=4C1D95" alt="星屑小站 · 已上线" /></a>
-<a href="https://github.com/maomao1OvO1?tab=repositories"><img src="https://img.shields.io/badge/GitHub-12%20%E4%B8%AA%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-9F7AEA?style=for-the-badge&logo=github&labelColor=4C1D95" alt="GitHub 公开仓库（12 个）" /></a>
+<a href="https://github.com/maomao1OvO1?tab=repositories"><img src="https://img.shields.io/badge/GitHub-13%20%E4%B8%AA%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-9F7AEA?style=for-the-badge&logo=github&labelColor=4C1D95" alt="GitHub 公开仓库（13 个）" /></a>
 
 </div>
 
@@ -67,6 +67,7 @@
 | [biezhuang](https://github.com/maomao1OvO1/biezhuang) | OPPO / ColorOS 两个固定组件开关，通过 Shizuku 一键切换与恢复 |
 | [lid-open-sound](https://github.com/maomao1OvO1/lid-open-sound) | Windows 笔记本开盖进桌面时的自定义音效工具 |
 | [girlune](https://github.com/maomao1OvO1/girlune) | 给家人也给自己用的离线极简经期记录 App：零权限、无广告、数据只存本机 |
+| [kaoqin-app](https://github.com/maomao1OvO1/kaoqin-app) | 考勤本：给店里记考勤的 Android 小工具，离线本地存储、大字大按钮，支持离职保留记录、同名自动接续与误删恢复 |
 | [baigong](https://github.com/maomao1OvO1/baigong) | ToolPocket 工具袋：61 个纯前端本地工具，中 / 英 / 日三语、PWA 可离线 |
 | [covermill](https://github.com/maomao1OvO1/covermill) | CoverMill 封面工坊：一次输入、六种尺寸、本地批量导出 |
 | [maomao1OvO1.github.io](https://github.com/maomao1OvO1/maomao1OvO1.github.io) | 星屑小站：博客与站长中心、13 款小游戏（8 款联机、其中 9 款接入排行榜）、硬件测试、网页 TTS（塔防只保留入口/跳转） |
@@ -200,6 +201,22 @@
 </div>
 
 </details>
+
+## 仓库说明
+
+这是 GitHub 个人主页仓库：`README.md` 是主页展示内容；`scripts/code_stats.py` 在 GitHub Actions 中统计公开仓库的代码总量，生成 `code-stats.json` 与 `code-stats.svg`；`.github/workflows/` 里还有 3D 贡献图和贡献贪吃蛇两个自动更新工作流；`assets/` 与 `profile-3d-contrib/` 是图片资源。
+
+本地重算代码统计：安装 Python 3，在仓库根目录执行 `python3 scripts/code_stats.py`。需要更高 GitHub API 限额时先设置环境变量 `GH_TOKEN`（可选）；脚本会覆盖 `code-stats.json` 与 `code-stats.svg`。三个工作流都可在仓库的 Actions 页面手动运行。
+
+## 维护约定 / 代码注释
+
+先读 [AGENTS.md](AGENTS.md) 再改本仓库。
+
+- 修改 `scripts/code_stats.py` 或 `.github/workflows/` 下的工作流时，必须同时写或更新中文新手向注释，说明这段代码做什么、为什么这样写、改了会影响哪些产物；只改代码不写注释不算完成。
+- 注释面向所有读者，用中立口吻，不写第一/第二人称、私人称呼、本机路径或账号凭据。
+- 产物不手改：`code-stats.json`、`code-stats.svg` 由 `code-stats.yml` 调用脚本生成；`profile-3d-contrib/profile-*.svg` 由 `3d-contrib.yml` 调用上游 action 生成；`output` 分支的 `snake.svg`、`snake-dark.svg` 由 `snake.yml` 生成。改源码或工作流后由 Actions 重新生成。
+- 旧注释与现状不符时就地改写或删除，不追加日期注记；文件头不写长变更日志。
+- 改动后运行 `python -m py_compile scripts/code_stats.py` 并确认工作流 YAML 语法有效；完整验证方式见 [AGENTS.md](AGENTS.md)。
 
 ---
 
